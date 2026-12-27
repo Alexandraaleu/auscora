@@ -10,8 +10,8 @@ const Footer = () => {
           margin: "0 auto",
           paddingLeft: "24px",
           paddingRight: "24px",
-          paddingTop: "104px",
-          paddingBottom: "88px",
+          paddingTop: "64px",
+          paddingBottom: "48px",
           display: "flex",
           flexWrap: "wrap",
           justifyContent: "space-between",
@@ -20,17 +20,17 @@ const Footer = () => {
       >
         <div
           style={{
-            flex: "0 1 620px",
+            flex: "0 1 520px",
             display: "flex",
             flexDirection: "column",
             alignItems: "flex-start",
-            gap: "26px",
+            gap: "18px",
           }}
         >
           <img
             src={auscoraWordmark}
             alt="AUSCORA"
-            style={{ width: "190px", height: "25px", filter: "brightness(0) invert(1)" }}
+            style={{ width: "152px", height: "20px", filter: "brightness(0) invert(1)" }}
           />
           <h2
             style={{
@@ -38,8 +38,8 @@ const Footer = () => {
               fontWeight: "500",
               letterSpacing: "-0.025em",
               lineHeight: "1.06",
-              fontSize: "54px",
-              marginTop: "14px",
+              fontSize: "36px",
+              marginTop: "4px",
             }}
           >
             Listening for
@@ -102,9 +102,7 @@ const Footer = () => {
               2800 Kongens Lyngby
             </div>
           </div>
-          <div style={{ fontSize: "13px", color: "#a9b4bc" }}>
-            Main photo: SHVETS production, Pexels. Other photo created with AI
-          </div>
+          <div style={{ fontSize: "13px", color: "#a9b4bc" }}>Some images created with AI</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <Link
@@ -112,9 +110,9 @@ const Footer = () => {
             style={{
               textDecoration: "none",
               color: "#c6cfd5",
-              fontSize: "19px",
-              letterSpacing: "-0.03em",
-              lineHeight: "1.7",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "1.8",
             }}
           >
             Home
@@ -124,9 +122,9 @@ const Footer = () => {
             style={{
               textDecoration: "none",
               color: "#c6cfd5",
-              fontSize: "19px",
-              letterSpacing: "-0.03em",
-              lineHeight: "1.7",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "1.8",
             }}
           >
             Team
@@ -136,9 +134,9 @@ const Footer = () => {
             style={{
               textDecoration: "none",
               color: "#c6cfd5",
-              fontSize: "19px",
-              letterSpacing: "-0.03em",
-              lineHeight: "1.7",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "1.8",
             }}
           >
             Vision
@@ -148,9 +146,9 @@ const Footer = () => {
             style={{
               textDecoration: "none",
               color: "#c6cfd5",
-              fontSize: "19px",
-              letterSpacing: "-0.03em",
-              lineHeight: "1.7",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "1.8",
             }}
           >
             Careers
@@ -160,9 +158,9 @@ const Footer = () => {
             style={{
               textDecoration: "none",
               color: "#c6cfd5",
-              fontSize: "19px",
-              letterSpacing: "-0.03em",
-              lineHeight: "1.7",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "1.8",
             }}
           >
             Contact
