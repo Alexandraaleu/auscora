@@ -1,97 +1,70 @@
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import auscoraLogo from "@/assets/auscora-logo.png";
+import auscoraWordmark from "@/assets/site/auscora-wordmark.png";
+
+const nav = [
+  ["/", "Home"],
+  ["/team", "Team"],
+  ["/vision", "Vision"],
+  ["/careers", "Careers"],
+] as const;
 
 const Header = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const location = useLocation();
-
-  const navLinks = [
-    { href: "/", label: "Home" },
-    { href: "/about", label: "About" },
-    { href: "/team", label: "Team" },
-    { href: "/careers", label: "Careers" },
-    { href: "/contact", label: "Contact" },
-  ];
-
-  const isActive = (path: string) => location.pathname === path;
-
+  const { pathname } = useLocation();
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
-        {/* Logo */}
-        <Link to="/" className="flex items-center">
-          <img 
-            src={auscoraLogo} 
-            alt="AUSCORA" 
-            className="h-28 w-auto"
-          />
-        </Link>
-
-        {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-1 md:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              to={link.href}
-              className={`px-4 py-2 text-sm font-medium transition-colors rounded-md ${
-                isActive(link.href)
-                  ? "text-primary bg-secondary"
-                  : "text-muted-foreground hover:text-foreground hover:bg-muted"
-              }`}
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
-
-        {/* Desktop CTA */}
-        <div className="hidden md:flex">
-          <Button asChild>
-            <a href="mailto:auscoradk@gmail.com">Get in Touch</a>
-          </Button>
-        </div>
-
-        {/* Mobile Menu Button */}
-        <button
-          className="flex h-10 w-10 items-center justify-center rounded-md text-foreground md:hidden"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-          aria-label="Toggle menu"
+    <header
+      style={{
+        background: "#ffffff",
+        border: "1px solid #0b131a",
+        borderRadius: "7px",
+        padding: "9px 10px 9px 24px",
+        display: "flex",
+        flexWrap: "wrap",
+        alignItems: "center",
+        justifyContent: "space-between",
+        gap: "10px 24px",
+      }}
+    >
+      <Link to="/" style={{ display: "flex", flex: "1 1 150px" }}>
+        <img src={auscoraWordmark} alt="AUSCORA" style={{ width: "144px", height: "19px" }} />
+      </Link>
+      <nav style={{ display: "flex", flexWrap: "wrap", gap: "8px 26px" }}>
+        {nav.map(([to, label]) => (
+          <Link
+            key={to}
+            to={to}
+            aria-current={pathname === to ? "page" : undefined}
+            style={{
+              textDecoration: "none",
+              fontSize: "15px",
+              fontWeight: pathname === to ? 600 : 500,
+              letterSpacing: "-0.01em",
+              color: "#0b131a",
+            }}
+          >
+            {label}
+          </Link>
+        ))}
+      </nav>
+      <div style={{ flex: "1 1 150px", display: "flex", justifyContent: "flex-end" }}>
+        <Link
+          to="/contact"
+          className="b"
+          style={{
+            textDecoration: "none",
+            fontSize: "15px",
+            fontWeight: "500",
+            letterSpacing: "-0.02em",
+            lineHeight: "46px",
+            padding: "0 25px",
+            borderRadius: "23px",
+            background: "#1f4460",
+            color: "#ffffff",
+            whiteSpace: "nowrap",
+          }}
         >
-          {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+          Talk to us
+        </Link>
       </div>
-
-      {/* Mobile Menu */}
-      {isMenuOpen && (
-        <div className="border-t border-border bg-background md:hidden">
-          <nav className="container mx-auto flex flex-col gap-1 px-4 py-4">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                to={link.href}
-                onClick={() => setIsMenuOpen(false)}
-                className={`px-4 py-3 text-sm font-medium transition-colors rounded-md ${
-                  isActive(link.href)
-                    ? "text-primary bg-secondary"
-                    : "text-muted-foreground hover:text-foreground hover:bg-muted"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <div className="mt-2 px-4">
-              <Button asChild className="w-full">
-                <a href="mailto:auscoradk@gmail.com" onClick={() => setIsMenuOpen(false)}>
-                  Get in Touch
-                </a>
-              </Button>
-            </div>
-          </nav>
-        </div>
-      )}
     </header>
   );
 };

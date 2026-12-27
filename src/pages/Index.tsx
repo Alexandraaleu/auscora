@@ -1,177 +1,1020 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Activity, AudioWaveform, TrendingUp } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { useState } from "react";
 import Layout from "@/components/Layout";
-
-import dtuSkylabLogo from "@/assets/partners/dtu-skylab.png";
-import websummitLogo from "@/assets/partners/websummit.png";
-import mikrolegatLogo from "@/assets/partners/mikrolegat.png";
-import techbbqLogo from "@/assets/partners/techbbq.png";
-import sduRioLogo from "@/assets/partners/sdu-rio.png";
-import bioinnovationLogo from "@/assets/partners/bioinnovation.png";
-import christianNielsensFondLogo from "@/assets/partners/christian-nielsens-fond.png";
-import ottoMonstedFondLogo from "@/assets/partners/otto-monsted-fond.png";
-import hospitalDaLuzLogo from "@/assets/partners/hospital-da-luz.png";
-
-const partners = [
-  { name: "DTU Skylab", logo: dtuSkylabLogo },
-  { name: "Mikrolegat", logo: mikrolegatLogo },
-  { name: "SDU RIO", logo: sduRioLogo },
-  { name: "TechBBQ", logo: techbbqLogo },
-  { name: "Web Summit", logo: websummitLogo },
-  { name: "BioInnovation Institute", logo: bioinnovationLogo },
-  { name: "Christian Nielsens Fond", logo: christianNielsensFondLogo },
-  { name: "Otto Mønsted Fond", logo: ottoMonstedFondLogo },
-  { name: "Hospital Da Luz", logo: hospitalDaLuzLogo },
-];
-
-const pillars = [
-  {
-    icon: Activity,
-    title: "The Problem",
-    description: "Pulmonary diseases affect hundreds of millions globally. ",
-  },
-  {
-    icon: AudioWaveform,
-    title: "Our Approach",
-    description: "AI that learns the sound signature of disease and delivers a decision-support signal.",
-  },
-  {
-    icon: TrendingUp,
-    title: "The Opportunity",
-    description:
-      "AI-powered disease diagnosis is already valued at roughly USD 4 billion and growing at about 20%+ annually.",
-  },
-];
-
-const milestones = [
-  "Early-stage with a working PoC",
-  "Clinical partnership at Hospital Da Luz",
-  "Validating with physicians on pulmonary conditions",
-];
+import dtuSkylab from "@/assets/site/dtu-skylab.png";
+import bioinnovation from "@/assets/site/bioinnovation.png";
+import christianNielsensFond from "@/assets/site/christian-nielsens-fond.png";
+import ottoMonstedFond from "@/assets/site/otto-monsted-fond.png";
+import ottoBruunsFond from "@/assets/site/otto-bruuns-fond.png";
+import mikrolegat from "@/assets/site/mikrolegat.png";
+import careAi from "@/assets/site/care-ai.jpg";
+import hero from "@/assets/site/hero.jpg";
 
 const Index = () => {
+  const [open, setOpen] = useState(1);
+  const toggle = (i: number) => setOpen(open === i ? 0 : i);
   return (
-    <Layout>
-      {/* Hero Section */}
-      <section className="relative overflow-hidden gradient-subtle">
-        <div className="container mx-auto px-4 py-24 md:px-6 md:py-40">
-          <div className="mx-auto max-w-3xl text-center">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm text-primary">
-              <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
-              Acoustic AI for Pulmonary Health
-            </div>
-            <p className="font-display text-sm uppercase tracking-[0.2em] text-muted-foreground">
-              Listen to the Future
-            </p>
-            <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
-              AI-Powered Detection of{" "}
-              <span className="text-primary">Pulmonary Disease</span>
-            </h1>
-            <p className="mt-6 text-lg text-muted-foreground leading-relaxed md:text-xl">
-              AUSCORA analyses lung sounds and provides physicians with clinical decision support, without radiation and without waiting for imaging.
-            </p>
-            <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Button size="lg" asChild className="gap-2">
-                <Link to="/about">
-                  Learn More
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </Button>
-              <Button size="lg" variant="outline" asChild>
-                <Link to="/contact">Get in Touch</Link>
-              </Button>
-            </div>
-          </div>
-        </div>
-        {/* Decorative gradient blob */}
-        <div className="absolute -bottom-1/2 left-1/2 -translate-x-1/2 h-[500px] w-[800px] rounded-full bg-primary/5 blur-3xl" />
-      </section>
-
-      {/* Problem / Approach / Opportunity */}
-      <section className="border-y border-border bg-muted/30 py-16 md:py-24">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="grid gap-8 md:grid-cols-3">
-            {pillars.map((pillar) => (
-              <div
-                key={pillar.title}
-                className="rounded-2xl border border-border bg-card p-8 shadow-soft transition-all duration-300 hover:shadow-card hover:border-primary/20"
+    <Layout
+      hero={
+        <>
+          <section
+            style={{
+              position: "relative",
+              margin: "-40px 1% 0",
+              minHeight: "850px",
+              overflow: "hidden",
+              backgroundColor: "#1f4460",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            <img
+              className="hero-photo"
+              src={hero}
+              alt="A nurse and an older man smiling as they talk"
+              style={{
+                position: "absolute",
+                left: "0",
+                top: "40px",
+                width: "100%",
+                height: "calc(100% - 40px)",
+                objectFit: "cover",
+                objectPosition: "50% 0%",
+                filter: "brightness(0.46)",
+              }}
+            />
+            <div
+              style={{
+                position: "relative",
+                padding: "110px 24px 60px",
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                textAlign: "center",
+                gap: "30px",
+                color: "#ffffff",
+              }}
+            >
+              <h1
+                style={{
+                  margin: "0",
+                  fontWeight: "500",
+                  letterSpacing: "-0.025em",
+                  lineHeight: "1.06",
+                  fontSize: "clamp(44px, 5.4vw, 78px)",
+                }}
               >
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-                  <pillar.icon className="h-6 w-6" />
-                </div>
-                <h2 className="mt-6 font-display text-xl font-semibold text-foreground">
-                  {pillar.title}
-                </h2>
-                <p className="mt-3 text-muted-foreground leading-relaxed">
-                  {pillar.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Where We Are */}
-      <section className="py-16 md:py-20">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="mx-auto max-w-3xl text-center">
-            <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Where We Are
-            </h2>
-            <div className="mt-8 flex flex-col items-stretch gap-4 md:flex-row">
-              {milestones.map((milestone) => (
-                <div
-                  key={milestone}
-                  className="flex-1 rounded-xl border border-border bg-card px-6 py-5 text-sm text-muted-foreground shadow-soft"
+                <span className="w" style={{ animationDelay: "0.00s" }}>
+                  Listening
+                </span>{" "}
+                <span className="w" style={{ animationDelay: "0.09s" }}>
+                  for
+                </span>{" "}
+                <span className="w" style={{ animationDelay: "0.18s" }}>
+                  what
+                </span>{" "}
+                <span className="w" style={{ animationDelay: "0.27s" }}>
+                  comes
+                </span>{" "}
+                <span className="w" style={{ animationDelay: "0.36s" }}>
+                  next.
+                </span>
+              </h1>
+              <p style={{ margin: "0", fontSize: "18px", letterSpacing: "-0.01em" }}>
+                We are developing a small sensor for people living with COPD.
+              </p>
+              <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
+                <Link
+                  to="/contact"
+                  className="b"
+                  style={{
+                    display: "inline-block",
+                    textDecoration: "none",
+                    fontWeight: "500",
+                    fontSize: "16px",
+                    letterSpacing: "-0.02em",
+                    lineHeight: "49px",
+                    padding: "0 38px",
+                    borderRadius: "27px",
+                    whiteSpace: "nowrap",
+                    background: "#ffffff",
+                    color: "#1f4460",
+                    border: "1.5px solid #ffffff",
+                  }}
                 >
-                  {milestone}
-                </div>
-              ))}
+                  Talk to us
+                </Link>
+                <Link
+                  to="/vision"
+                  className="b"
+                  style={{
+                    display: "inline-block",
+                    textDecoration: "none",
+                    fontWeight: "500",
+                    fontSize: "16px",
+                    letterSpacing: "-0.02em",
+                    lineHeight: "49px",
+                    padding: "0 38px",
+                    borderRadius: "27px",
+                    whiteSpace: "nowrap",
+                    background: "transparent",
+                    color: "#ffffff",
+                    border: "1.5px solid #ffffff",
+                  }}
+                >
+                  Our vision
+                </Link>
+              </div>
+            </div>
+          </section>
+          <div style={{ height: "20px" }} />
+        </>
+      }
+    >
+      <section
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "84px",
+          paddingBottom: "100px",
+          display: "flex",
+          flexDirection: "column",
+          gap: "40px",
+        }}
+      >
+        <section
+          aria-label="Our supporters"
+          style={{
+            width: "100%",
+            maxWidth: "1312px",
+            boxSizing: "border-box",
+            margin: "-22px auto 51px",
+            minHeight: "44px",
+            overflow: "hidden",
+            WebkitMaskImage: "linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)",
+            maskImage: "linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)",
+          }}
+        >
+          <div className="m" style={{ display: "flex", width: "max-content" }}>
+            <div
+              style={{
+                flex: "none",
+                minWidth: "1312px",
+                boxSizing: "border-box",
+                paddingRight: "72px",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: "72px",
+              }}
+            >
+              <img
+                src={dtuSkylab}
+                alt="DTU Skylab"
+                style={{ height: "20px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={bioinnovation}
+                alt="BioInnovation Institute"
+                style={{ height: "40px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={christianNielsensFond}
+                alt="Christian Nielsens Fond"
+                style={{ height: "44px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={ottoMonstedFond}
+                alt="Otto Mønsteds Fond"
+                style={{ height: "30px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={ottoBruunsFond}
+                alt="Otto Bruuns Fond"
+                style={{ height: "22px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={mikrolegat}
+                alt="Mikrolegat"
+                style={{ height: "38px", width: "auto", filter: "grayscale(1)" }}
+              />
+            </div>
+            <div
+              aria-hidden="true"
+              style={{
+                flex: "none",
+                minWidth: "1312px",
+                boxSizing: "border-box",
+                paddingRight: "72px",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: "72px",
+              }}
+            >
+              <img src={dtuSkylab} alt="" style={{ height: "20px", width: "auto", filter: "grayscale(1)" }} />
+              <img
+                src={bioinnovation}
+                alt=""
+                style={{ height: "40px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={christianNielsensFond}
+                alt=""
+                style={{ height: "44px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={ottoMonstedFond}
+                alt=""
+                style={{ height: "30px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={ottoBruunsFond}
+                alt=""
+                style={{ height: "22px", width: "auto", filter: "grayscale(1)" }}
+              />
+              <img
+                src={mikrolegat}
+                alt=""
+                style={{ height: "38px", width: "auto", filter: "grayscale(1)" }}
+              />
             </div>
           </div>
+        </section>
+        <div
+          style={{
+            alignSelf: "flex-start",
+            background: "#e4e7e8",
+            color: "#0b131a",
+            borderRadius: "4px",
+            padding: "5px 12px",
+            fontSize: "14px",
+            fontWeight: "600",
+            letterSpacing: "-0.01em",
+          }}
+        >
+          The product
         </div>
-      </section>
-
-
-      {/* CTA Section */}
-      <section className="py-20 md:py-28">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="mx-auto max-w-3xl rounded-3xl bg-primary p-10 text-center md:p-16">
-            <h2 className="font-display text-3xl font-bold tracking-tight text-primary-foreground sm:text-4xl">
-              Partner With Us
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "48px 60px" }}>
+          <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column", gap: "12px" }}>
+            <div style={{ background: "#1f4460", borderRadius: "9px", overflow: "hidden" }}>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 540 420"
+                style={{ display: "block", width: "100%", height: "auto" }}
+              >
+                <circle
+                  className="r"
+                  cx="270"
+                  cy="210"
+                  r="190"
+                  fill="none"
+                  stroke="#a9c8dc"
+                  strokeWidth="1.5"
+                  opacity="0.4"
+                />
+                <circle
+                  className="r"
+                  cx="270"
+                  cy="210"
+                  r="146"
+                  fill="none"
+                  stroke="#a9c8dc"
+                  strokeWidth="3"
+                  opacity="0.4"
+                />
+                <circle
+                  className="r"
+                  cx="270"
+                  cy="210"
+                  r="104"
+                  fill="none"
+                  stroke="#a9c8dc"
+                  strokeWidth="9"
+                  opacity="0.4"
+                />
+                <circle cx="270" cy="210" r="64" fill="#a9c8dc" opacity="0.4" />
+              </svg>
+            </div>
+          </div>
+          <div
+            style={{
+              flex: "1 1 420px",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              gap: "18px",
+            }}
+          >
+            <h2
+              style={{
+                margin: "0",
+                fontWeight: "500",
+                letterSpacing: "-0.025em",
+                lineHeight: "1.06",
+                fontSize: "48px",
+              }}
+            >
+              The AUSCORA wearable
             </h2>
-            <p className="mt-4 text-primary-foreground/80 text-lg">
-              Connect with our team to learn more about AUSCORA and explore partnership opportunities.
+            <p style={{ margin: "0", fontSize: "19px", lineHeight: "1.35", letterSpacing: "-0.02em" }}>
+              A small sensor for use at home, with the aim of bringing a change to a clinician sooner.
             </p>
-            <div className="mt-8">
-              <Button size="lg" variant="secondary" asChild>
-                <Link to="/contact?type=partner#join">Become a Partner</Link>
-              </Button>
+            <div style={{ alignSelf: "stretch", display: "flex", flexDirection: "column", gap: "6px" }}>
+              <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+                <button
+                  type="button"
+                  onClick={() => toggle(1)}
+                  aria-expanded={open === 1}
+                  style={{
+                    width: "100%",
+                    minHeight: "44px",
+                    border: "0",
+                    background: "transparent",
+                    font: "inherit",
+                    fontWeight: "500",
+                    color: "#0b131a",
+                    textAlign: "left",
+                    padding: "0 14px",
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "13px",
+                    cursor: "pointer",
+                  }}
+                >
+                  <span
+                    aria-hidden="true"
+                    style={{
+                      fontSize: "24px",
+                      fontWeight: "400",
+                      lineHeight: "1",
+                      color: "#6b7780",
+                      width: "14px",
+                    }}
+                  >
+                    {open === 1 ? "–" : "+"}
+                  </span>
+                  <span>Who is it for?</span>
+                </button>
+                {open === 1 && (
+                  <>
+                    <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                      People living with COPD, and the respiratory teams who look after them.
+                    </p>
+                  </>
+                )}
+              </div>
+              <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+                <button
+                  type="button"
+                  onClick={() => toggle(2)}
+                  aria-expanded={open === 2}
+                  style={{
+                    width: "100%",
+                    minHeight: "44px",
+                    border: "0",
+                    background: "transparent",
+                    font: "inherit",
+                    fontWeight: "500",
+                    color: "#0b131a",
+                    textAlign: "left",
+                    padding: "0 14px",
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "13px",
+                    cursor: "pointer",
+                  }}
+                >
+                  <span
+                    aria-hidden="true"
+                    style={{
+                      fontSize: "24px",
+                      fontWeight: "400",
+                      lineHeight: "1",
+                      color: "#6b7780",
+                      width: "14px",
+                    }}
+                  >
+                    {open === 2 ? "–" : "+"}
+                  </span>
+                  <span>Why at home?</span>
+                </button>
+                {open === 2 && (
+                  <>
+                    <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                      Flare-ups start between appointments, when nobody is watching.
+                    </p>
+                  </>
+                )}
+              </div>
+              <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+                <button
+                  type="button"
+                  onClick={() => toggle(3)}
+                  aria-expanded={open === 3}
+                  style={{
+                    width: "100%",
+                    minHeight: "44px",
+                    border: "0",
+                    background: "transparent",
+                    font: "inherit",
+                    fontWeight: "500",
+                    color: "#0b131a",
+                    textAlign: "left",
+                    padding: "0 14px",
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "13px",
+                    cursor: "pointer",
+                  }}
+                >
+                  <span
+                    aria-hidden="true"
+                    style={{
+                      fontSize: "24px",
+                      fontWeight: "400",
+                      lineHeight: "1",
+                      color: "#6b7780",
+                      width: "14px",
+                    }}
+                  >
+                    {open === 3 ? "–" : "+"}
+                  </span>
+                  <span>Who sees the data?</span>
+                </button>
+                {open === 3 && (
+                  <>
+                    <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                      The care team. They review it and decide what to do next.
+                    </p>
+                  </>
+                )}
+              </div>
             </div>
+            <Link
+              to="/contact"
+              className="b"
+              style={{
+                display: "inline-block",
+                textDecoration: "none",
+                fontWeight: "500",
+                fontSize: "16px",
+                letterSpacing: "-0.02em",
+                lineHeight: "49px",
+                padding: "0 38px",
+                borderRadius: "27px",
+                whiteSpace: "nowrap",
+                background: "#1f4460",
+                color: "#ffffff",
+                border: "1.5px solid #1f4460",
+              }}
+            >
+              Join the waiting list
+            </Link>
           </div>
         </div>
       </section>
-
-      {/* Partners Section */}
-      <section className="py-16 md:py-20 border-t border-border/50">
-        <div className="container mx-auto px-4 md:px-6">
-          <p className="text-center text-sm font-medium uppercase tracking-wider text-muted-foreground mb-10">
-            Supported By
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12 lg:gap-16">
-            {partners.map((partner) => (
+      <section style={{ margin: "0 1%", background: "#e9ebec", borderRadius: "7px" }}>
+        <div
+          style={{
+            maxWidth: "1360px",
+            margin: "0 auto",
+            paddingLeft: "24px",
+            paddingRight: "24px",
+            paddingTop: "60px",
+            paddingBottom: "60px",
+            display: "flex",
+            flexDirection: "column",
+            gap: "16px",
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              alignItems: "flex-start",
+              justifyContent: "space-between",
+              gap: "20px 32px",
+              marginBottom: "28px",
+            }}
+          >
+            <div>
+              <h2
+                style={{
+                  margin: "0",
+                  fontWeight: "500",
+                  letterSpacing: "-0.025em",
+                  lineHeight: "1.06",
+                  fontSize: "54px",
+                }}
+              >
+                From home to clinician
+              </h2>
+              <p style={{ margin: "12px 0 0", maxWidth: "480px", fontSize: "17px", color: "#4d5a64" }}>
+                Nothing to press and nothing to log. The person lives their day, and the care team gets the
+                picture.
+              </p>
+            </div>
+            <Link
+              to="/contact"
+              className="b"
+              style={{
+                display: "inline-block",
+                textDecoration: "none",
+                fontWeight: "500",
+                fontSize: "16px",
+                letterSpacing: "-0.02em",
+                lineHeight: "49px",
+                padding: "0 38px",
+                borderRadius: "27px",
+                whiteSpace: "nowrap",
+                background: "#1f4460",
+                color: "#ffffff",
+                border: "1.5px solid #1f4460",
+              }}
+            >
+              Talk to us
+            </Link>
+          </div>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "28px 20px" }}>
+            <div style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "8px" }}>
               <div
-                key={partner.name}
-                className="flex h-16 items-center justify-center px-4 grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300"
+                style={{
+                  position: "relative",
+                  overflow: "hidden",
+                  height: "386px",
+                  borderRadius: "9px",
+                  backgroundColor: "#53636f",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginBottom: "10px",
+                }}
               >
                 <img
-                  src={partner.logo}
-                  alt={partner.name}
-                  className="h-full w-auto max-w-[170px] object-contain"
+                  src={careAi}
+                  alt=""
+                  style={{
+                    position: "absolute",
+                    inset: "-40px",
+                    width: "calc(100% + 80px)",
+                    height: "calc(100% + 80px)",
+                    objectFit: "cover",
+                    objectPosition: "80% 50%",
+                    filter: "blur(22px) brightness(1.15)",
+                  }}
                 />
+                <div
+                  style={{
+                    position: "relative",
+                    width: "78%",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "10px",
+                  }}
+                >
+                  <div
+                    style={{
+                      background: "#ffffff",
+                      borderRadius: "12px",
+                      padding: "14px 18px",
+                      fontSize: "15px",
+                      boxShadow: "0 10px 30px -12px rgba(11,19,26,0.35)",
+                    }}
+                  >
+                    <div style={{ fontWeight: "600", marginBottom: "14px" }}>This week</div>
+                    <div style={{ display: "flex", justifyContent: "space-between" }}>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontSize: "13px",
+                          color: "#4d5a64",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "24px",
+                            height: "24px",
+                            borderRadius: "12px",
+                            background: "#1f4460",
+                          }}
+                        ></span>
+                        M
+                      </div>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontSize: "13px",
+                          color: "#4d5a64",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "24px",
+                            height: "24px",
+                            borderRadius: "12px",
+                            background: "#1f4460",
+                          }}
+                        ></span>
+                        T
+                      </div>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontSize: "13px",
+                          color: "#4d5a64",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "24px",
+                            height: "24px",
+                            borderRadius: "12px",
+                            background: "#1f4460",
+                          }}
+                        ></span>
+                        W
+                      </div>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontSize: "13px",
+                          color: "#4d5a64",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "24px",
+                            height: "24px",
+                            borderRadius: "12px",
+                            background: "#1f4460",
+                          }}
+                        ></span>
+                        T
+                      </div>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontSize: "13px",
+                          color: "#4d5a64",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "24px",
+                            height: "24px",
+                            borderRadius: "12px",
+                            background: "#1f4460",
+                          }}
+                        ></span>
+                        F
+                      </div>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontSize: "13px",
+                          color: "#4d5a64",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "24px",
+                            height: "24px",
+                            borderRadius: "12px",
+                            background: "#e4e7e8",
+                          }}
+                        ></span>
+                        S
+                      </div>
+                      <div
+                        style={{
+                          display: "flex",
+                          flexDirection: "column",
+                          alignItems: "center",
+                          gap: "8px",
+                          fontSize: "13px",
+                          color: "#4d5a64",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "24px",
+                            height: "24px",
+                            borderRadius: "12px",
+                            background: "#e4e7e8",
+                          }}
+                        ></span>
+                        S
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
-            ))}
+              <h3 style={{ margin: "0", fontSize: "17px", fontWeight: "600" }}>Worn at home</h3>
+              <p style={{ margin: "0", fontSize: "15px", color: "#4d5a64" }}>
+                Every day, not one reading at a check-up.
+              </p>
+            </div>
+            <div style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "8px" }}>
+              <div
+                style={{
+                  position: "relative",
+                  overflow: "hidden",
+                  height: "386px",
+                  borderRadius: "9px",
+                  backgroundColor: "#53636f",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginBottom: "10px",
+                }}
+              >
+                <img
+                  src={careAi}
+                  alt=""
+                  style={{
+                    position: "absolute",
+                    inset: "-40px",
+                    width: "calc(100% + 80px)",
+                    height: "calc(100% + 80px)",
+                    objectFit: "cover",
+                    objectPosition: "80% 50%",
+                    filter: "blur(22px) brightness(1.15)",
+                  }}
+                />
+                <div
+                  style={{
+                    position: "relative",
+                    width: "78%",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "10px",
+                  }}
+                >
+                  <div
+                    style={{
+                      background: "#ffffff",
+                      borderRadius: "12px",
+                      padding: "14px 18px",
+                      fontSize: "15px",
+                      boxShadow: "0 10px 30px -12px rgba(11,19,26,0.35)",
+                    }}
+                  >
+                    <span
+                      style={{
+                        background: "#e4e7e8",
+                        borderRadius: "4px",
+                        padding: "2px 8px",
+                        fontSize: "13px",
+                      }}
+                    >
+                      New
+                    </span>
+                    <div style={{ fontWeight: "600", marginTop: "10px" }}>A change</div>
+                    <div style={{ color: "#4d5a64" }}>For the care team to review</div>
+                  </div>
+                  <div
+                    style={{
+                      background: "#ffffff",
+                      borderRadius: "12px",
+                      padding: "14px 18px",
+                      fontSize: "15px",
+                      boxShadow: "0 10px 30px -12px rgba(11,19,26,0.35)",
+                    }}
+                  >
+                    <span style={{ color: "#4d5a64" }}>Earlier this week</span>
+                    <br />
+                    No change
+                  </div>
+                </div>
+              </div>
+              <h3 style={{ margin: "0", fontSize: "17px", fontWeight: "600" }}>Notices change</h3>
+              <p style={{ margin: "0", fontSize: "15px", color: "#4d5a64" }}>
+                The aim is to pick it up before it becomes an emergency.
+              </p>
+            </div>
+            <div style={{ flex: "1 1 300px", display: "flex", flexDirection: "column", gap: "8px" }}>
+              <div
+                style={{
+                  position: "relative",
+                  overflow: "hidden",
+                  height: "386px",
+                  borderRadius: "9px",
+                  backgroundColor: "#53636f",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginBottom: "10px",
+                }}
+              >
+                <img
+                  src={careAi}
+                  alt=""
+                  style={{
+                    position: "absolute",
+                    inset: "-40px",
+                    width: "calc(100% + 80px)",
+                    height: "calc(100% + 80px)",
+                    objectFit: "cover",
+                    objectPosition: "80% 50%",
+                    filter: "blur(22px) brightness(1.15)",
+                  }}
+                />
+                <div
+                  style={{
+                    position: "relative",
+                    width: "78%",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "10px",
+                  }}
+                >
+                  <div
+                    style={{
+                      background: "#ffffff",
+                      borderRadius: "12px",
+                      padding: "14px 18px",
+                      fontSize: "15px",
+                      boxShadow: "0 10px 30px -12px rgba(11,19,26,0.35)",
+                    }}
+                  >
+                    <div style={{ fontWeight: "600", marginBottom: "8px" }}>Next step</div>
+                    <div style={{ padding: "7px 0" }}>Call the patient</div>
+                    <div
+                      style={{
+                        background: "#eef3f6",
+                        borderRadius: "7px",
+                        padding: "7px 10px",
+                        margin: "0 -10px",
+                      }}
+                    >
+                      Book a visit
+                    </div>
+                    <div style={{ padding: "7px 0" }}>Keep watching</div>
+                  </div>
+                </div>
+              </div>
+              <h3 style={{ margin: "0", fontSize: "17px", fontWeight: "600" }}>The clinician decides</h3>
+              <p style={{ margin: "0", fontSize: "15px", color: "#4d5a64" }}>
+                Information to review. The decision stays with the care team.
+              </p>
+            </div>
+          </div>
+          <p style={{ margin: "6px 0 0", fontSize: "13px", color: "#4d5a64" }}>Screens are illustrative.</p>
+        </div>
+      </section>
+      <section
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "104px",
+          paddingBottom: "100px",
+          display: "flex",
+          flexDirection: "column",
+          gap: "18px",
+        }}
+      >
+        <div
+          style={{
+            alignSelf: "flex-start",
+            background: "#e4e7e8",
+            color: "#0b131a",
+            borderRadius: "4px",
+            padding: "5px 12px",
+            fontSize: "14px",
+            fontWeight: "600",
+            letterSpacing: "-0.01em",
+          }}
+        >
+          Why it matters
+        </div>
+        <div
+          style={{
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "flex-end",
+            justifyContent: "space-between",
+            gap: "24px",
+          }}
+        >
+          <h2
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "54px",
+            }}
+          >
+            Avoid hospitalizations.
+            <br />
+            Preserve lung function.
+          </h2>
+          <Link
+            to="/vision"
+            className="b"
+            style={{
+              display: "inline-block",
+              textDecoration: "none",
+              fontWeight: "500",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "49px",
+              padding: "0 38px",
+              borderRadius: "27px",
+              whiteSpace: "nowrap",
+              background: "#1f4460",
+              color: "#ffffff",
+              border: "1.5px solid #1f4460",
+            }}
+          >
+            Our vision
+          </Link>
+        </div>
+        <div style={{ marginTop: "30px", display: "flex", flexWrap: "wrap", gap: "10px" }}>
+          <div
+            style={{
+              flex: "1.9 1 420px",
+              minHeight: "560px",
+              boxSizing: "border-box",
+              position: "relative",
+              overflow: "hidden",
+              borderRadius: "9px",
+              backgroundColor: "#101b24",
+              color: "#ffffff",
+              padding: "34px",
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "flex-end",
+            }}
+          >
+            <img
+              src={careAi}
+              alt=""
+              style={{
+                position: "absolute",
+                inset: "0",
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                filter: "grayscale(1) brightness(0.45)",
+              }}
+            />
+            <div
+              style={{
+                position: "relative",
+                fontSize: "clamp(64px, 8.4vw, 122px)",
+                fontWeight: "500",
+                letterSpacing: "-0.035em",
+                lineHeight: "0.95",
+              }}
+            >
+              3.4 million
+            </div>
+            <p
+              style={{ position: "relative", margin: "16px 0 0", fontSize: "19px", letterSpacing: "-0.02em" }}
+            >
+              people died of COPD in 2023. Source: WHO
+            </p>
+          </div>
+          <div style={{ flex: "1 1 320px", display: "flex", flexDirection: "column", gap: "10px" }}>
+            <div
+              style={{
+                flex: "1 1 auto",
+                background: "#e9ebec",
+                borderRadius: "9px",
+                padding: "24px",
+                fontSize: "27px",
+                lineHeight: "1.24",
+                letterSpacing: "-0.015em",
+              }}
+            >
+              COPD makes it hard to breathe, and flare-ups put people in hospital. We want care teams to hear
+              about a change while there is still time to act.
+            </div>
           </div>
         </div>
       </section>

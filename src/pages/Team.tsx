@@ -1,136 +1,614 @@
 import { Link } from "react-router-dom";
-import { Linkedin, Users } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import Layout from "@/components/Layout";
-
-import alexandraPhoto from "@/assets/team/alexandra.png";
-import balavigneshPhoto from "@/assets/team/balavignesh.png";
-import valentinaPhoto from "@/assets/team/valentina.png";
-import mauricioPhoto from "@/assets/team/mauricio-fixed.png";
-import matteoPhoto from "@/assets/team/matteo.jpg";
-import luciePhoto from "@/assets/team/lucie.jpg";
-import dimitrosPhoto from "@/assets/team/dimitros.jpg";
-import martimPhoto from "@/assets/team/martim.jpg";
-import emmaPhoto from "@/assets/team/emma.jpg";
-import zhijinPhoto from "@/assets/team/zhijin.jpg";
-import torkildPhoto from "@/assets/team/torkild.jpg";
-import anettePhoto from "@/assets/team/anette.jpg";
-import madsPhoto from "@/assets/team/mads.jpg";
-import amaliePhoto from "@/assets/team/amalie.jpg";
+import founderAlexandra from "@/assets/site/founder-alexandra.jpg";
+import founderMauricio from "@/assets/site/founder-mauricio.jpg";
+import founderBalavignesh from "@/assets/site/founder-balavignesh.jpg";
+import tValentina from "@/assets/site/t-valentina.jpg";
+import tMatteo from "@/assets/site/t-matteo.jpg";
+import tLucie from "@/assets/site/t-lucie.jpg";
+import tDimitros from "@/assets/site/t-dimitros.jpg";
+import tMartim from "@/assets/site/t-martim.jpg";
+import tEmma from "@/assets/site/t-emma.jpg";
+import tZhijin from "@/assets/site/t-zhijin.jpg";
+import tTorkild from "@/assets/site/t-torkild.jpg";
+import tAnette from "@/assets/site/t-anette.jpg";
+import tMads from "@/assets/site/t-mads.jpg";
+import tAmalie from "@/assets/site/t-amalie.jpg";
 
 const Team = () => {
-  const team: { name: string; role: string; linkedin?: string; photo?: string }[] = [
-    { name: "Alexandra Leu", role: "CEO", linkedin: "https://www.linkedin.com/in/alexandra-leu-236a9621a", photo: alexandraPhoto },
-    { name: "Mauricio Parás", role: "CTO", photo: mauricioPhoto },
-    { name: "Balavignesh Baskar", role: "CMO", linkedin: "https://www.linkedin.com/in/balavignesh-baskar-3609a0356/", photo: balavigneshPhoto },
-    { name: "Valentina Trolese", role: "AI Lead", linkedin: "https://www.linkedin.com/in/valentina-trolese-2aa932380/", photo: valentinaPhoto },
-    { name: "Matteo", role: "Founding Engineer", photo: matteoPhoto },
-    { name: "Lucie", role: "Patient Journey", photo: luciePhoto },
-    { name: "Dimitros", role: "Algorithm Developer", photo: dimitrosPhoto },
-    { name: "Martim", role: "Algorithm Developer", photo: martimPhoto },
-    { name: "Emma", role: "UX & UI", photo: emmaPhoto },
-    { name: "Zhijin", role: "IP", photo: zhijinPhoto },
-  ];
-
-  const mentors = [
-    { name: "Torkild", role: "Mentor", photo: torkildPhoto },
-    { name: "Anette", role: "Mentor", photo: anettePhoto },
-    { name: "Mads", role: "Mentor", photo: madsPhoto },
-    { name: "Amalie", role: "Startup Coach", photo: amaliePhoto },
-  ];
-
   return (
     <Layout>
-      {/* Hero Section */}
-      <section className="gradient-subtle py-16 md:py-24">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="mx-auto max-w-3xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm text-primary mb-6">
-              <Users className="h-4 w-4" />
-              Our Team
-            </div>
-            <h1 className="font-display text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-              Meet the People Behind AUSCORA
-            </h1>
-            <p className="mt-4 text-lg text-muted-foreground">
-              A passionate team dedicated to revolutionizing healthcare technology through innovation and precision engineering.
-            </p>
-          </div>
+      <section
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "56px",
+          display: "flex",
+          flexDirection: "column",
+          gap: "18px",
+        }}
+      >
+        <div
+          style={{
+            alignSelf: "flex-start",
+            background: "#e4e7e8",
+            color: "#0b131a",
+            borderRadius: "4px",
+            padding: "5px 12px",
+            fontSize: "14px",
+            fontWeight: "600",
+            letterSpacing: "-0.01em",
+          }}
+        >
+          Co-founders
         </div>
-      </section>
-
-      {/* Team Members */}
-      <section className="py-16 md:py-24">
-        <div className="container mx-auto px-4 md:px-6">
-          <h2 className="font-display text-2xl font-bold text-foreground text-center mb-10">The Team</h2>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
-            {team.map((member) => {
-              const Wrapper = member.linkedin ? "a" : "div";
-              return (
-                <Wrapper
-                  key={member.name}
-                  {...(member.linkedin ? { href: member.linkedin, target: "_blank", rel: "noopener noreferrer" } : {})}
-                  className="group rounded-2xl border border-border bg-card p-6 shadow-soft transition-all hover:shadow-lg hover:border-primary/30 hover:-translate-y-1"
+        <h1
+          style={{
+            margin: "0",
+            fontWeight: "500",
+            letterSpacing: "-0.025em",
+            lineHeight: "1.06",
+            fontSize: "42px",
+          }}
+        >
+          <span className="w" style={{ animationDelay: "0.00s" }}>
+            Meet
+          </span>{" "}
+          <span className="w" style={{ animationDelay: "0.09s" }}>
+            the
+          </span>{" "}
+          <span className="w" style={{ animationDelay: "0.18s" }}>
+            three
+          </span>{" "}
+          <span className="w" style={{ animationDelay: "0.27s" }}>
+            founders
+          </span>{" "}
+          <span className="w" style={{ animationDelay: "0.36s" }}>
+            behind
+          </span>{" "}
+          <span className="w" style={{ animationDelay: "0.45s" }}>
+            AUSCORA
+          </span>
+        </h1>
+        <div style={{ marginTop: "24px", display: "flex", flexWrap: "wrap", gap: "24px" }}>
+          <div style={{ flex: "1 1 280px", display: "flex", flexDirection: "column", gap: "16px" }}>
+            <img
+              src={founderAlexandra}
+              alt="Alexandra Leu"
+              style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", borderRadius: "10px" }}
+            />
+            <div
+              style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "12px" }}
+            >
+              <div>
+                <h3
+                  style={{
+                    margin: "0",
+                    fontWeight: "500",
+                    letterSpacing: "-0.03em",
+                    lineHeight: "1.06",
+                    fontSize: "21px",
+                  }}
                 >
-                  <div className="h-24 w-24 mx-auto mb-5 rounded-full overflow-hidden bg-muted flex items-center justify-center">
-                    {member.photo ? (
-                      <img src={member.photo} alt={member.name} className="h-full w-full object-cover object-top" />
-                    ) : (
-                      <span className="font-display text-xl font-semibold text-muted-foreground">
-                        {member.name.split(" ").map((n) => n[0]).join("")}
-                      </span>
-                    )}
-                  </div>
-                  <h3 className="font-display text-lg font-semibold text-foreground text-center">{member.name}</h3>
-                  <p className="mt-1 text-sm text-primary font-medium text-center">{member.role}</p>
-                  {member.linkedin && (
-                    <div className="mt-4 flex justify-center">
-                      <div className="flex items-center gap-2 text-sm text-muted-foreground group-hover:text-primary transition-colors">
-                        <Linkedin className="h-4 w-4" />
-                        <span>Connect</span>
-                      </div>
-                    </div>
-                  )}
-                </Wrapper>
-              );
-            })}
-          </div>
-
-          <h2 className="font-display text-2xl font-bold text-foreground text-center mt-20 mb-10">Mentors & Coach</h2>
-          <div className="mx-auto max-w-4xl grid gap-6 grid-cols-2 lg:grid-cols-4">
-            {mentors.map((m) => (
-              <div key={m.name} className="rounded-2xl border border-border bg-card p-6 shadow-soft text-center">
-                <div className="h-20 w-20 mx-auto mb-4 rounded-full overflow-hidden bg-muted">
-                  <img src={m.photo} alt={m.name} className="h-full w-full object-cover" />
-                </div>
-                <h3 className="font-display font-semibold text-foreground">{m.name}</h3>
-                <p className="mt-1 text-sm text-primary font-medium">{m.role}</p>
+                  Alexandra Leu
+                </h3>
+                <div style={{ marginTop: "4px", color: "#4d5a64" }}>Co-founder and CEO</div>
               </div>
-            ))}
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.linkedin.com/in/alexandra-leu-236a9621a"
+                style={{ fontSize: "14px", color: "#0b131a" }}
+              >
+                LinkedIn
+              </a>
+            </div>
+          </div>
+          <div style={{ flex: "1 1 280px", display: "flex", flexDirection: "column", gap: "16px" }}>
+            <img
+              src={founderMauricio}
+              alt="Mauricio Parás"
+              style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", borderRadius: "10px" }}
+            />
+            <div
+              style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "12px" }}
+            >
+              <div>
+                <h3
+                  style={{
+                    margin: "0",
+                    fontWeight: "500",
+                    letterSpacing: "-0.03em",
+                    lineHeight: "1.06",
+                    fontSize: "21px",
+                  }}
+                >
+                  Mauricio Parás
+                </h3>
+                <div style={{ marginTop: "4px", color: "#4d5a64" }}>Co-founder and CTO</div>
+              </div>
+            </div>
+          </div>
+          <div style={{ flex: "1 1 280px", display: "flex", flexDirection: "column", gap: "16px" }}>
+            <img
+              src={founderBalavignesh}
+              alt="Balavignesh Baskar"
+              style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", borderRadius: "10px" }}
+            />
+            <div
+              style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "12px" }}
+            >
+              <div>
+                <h3
+                  style={{
+                    margin: "0",
+                    fontWeight: "500",
+                    letterSpacing: "-0.03em",
+                    lineHeight: "1.06",
+                    fontSize: "21px",
+                  }}
+                >
+                  Balavignesh Baskar
+                </h3>
+                <div style={{ marginTop: "4px", color: "#4d5a64" }}>Co-founder and CMO</div>
+              </div>
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.linkedin.com/in/balavignesh-baskar-3609a0356/"
+                style={{ fontSize: "14px", color: "#0b131a" }}
+              >
+                LinkedIn
+              </a>
+            </div>
           </div>
         </div>
       </section>
-
-      {/* CTA Section */}
-      <section className="border-t border-border bg-muted/30 py-16 md:py-24">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="font-display text-3xl font-bold tracking-tight text-foreground">
-              Join Our Team
-            </h2>
-            <p className="mt-4 text-muted-foreground">
-              We're always looking for talented individuals who share our passion for 
-              advancing healthcare through innovation.
-            </p>
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" asChild>
-                <Link to="/careers">View Open Positions</Link>
-              </Button>
-              <Button size="lg" variant="outline" asChild>
-                <Link to="/contact">Get in Touch</Link>
-              </Button>
-            </div>
+      <section
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "110px",
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "48px 60px",
+        }}
+      >
+        <div style={{ flex: "1 1 320px", display: "flex", flexDirection: "column", gap: "18px" }}>
+          <div
+            style={{
+              alignSelf: "flex-start",
+              background: "#e4e7e8",
+              color: "#0b131a",
+              borderRadius: "4px",
+              padding: "5px 12px",
+              fontSize: "14px",
+              fontWeight: "600",
+              letterSpacing: "-0.01em",
+            }}
+          >
+            Our team
           </div>
+          <h2
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "54px",
+            }}
+          >
+            About us
+          </h2>
+          <p
+            style={{
+              margin: "0",
+              maxWidth: "440px",
+              fontSize: "19px",
+              lineHeight: "1.35",
+              letterSpacing: "-0.02em",
+            }}
+          >
+            Ten people across engineering, clinical work, design and IP. We started in the DTU ecosystem and
+            work from Kongens Lyngby.
+          </p>
+        </div>
+        <div
+          style={{
+            flex: "1.5 1 480px",
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fill, minmax(min(130px, 42%), 1fr))",
+            gap: "28px 20px",
+          }}
+        >
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tValentina}
+              alt="Valentina Trolese"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Valentina Trolese</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>AI Lead</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tMatteo}
+              alt="Matteo"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Matteo</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Founding Engineer</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tLucie}
+              alt="Lucie"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Lucie</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Patient Journey</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tDimitros}
+              alt="Dimitros"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Dimitros</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Algorithm Developer</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tMartim}
+              alt="Martim"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Martim</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Algorithm Developer</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tEmma}
+              alt="Emma"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Emma</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>UX & UI</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tZhijin}
+              alt="Zhijin"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Zhijin</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>IP</div>
+          </div>
+        </div>
+      </section>
+      <section
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "110px",
+          display: "flex",
+          flexDirection: "column",
+        }}
+      >
+        <h2
+          style={{
+            margin: "0",
+            fontWeight: "500",
+            letterSpacing: "-0.025em",
+            lineHeight: "1.06",
+            fontSize: "54px",
+            marginBottom: "40px",
+          }}
+        >
+          Our values
+        </h2>
+        <div
+          style={{
+            borderTop: "1px solid #c9cfd3",
+            padding: "26px 0",
+            display: "flex",
+            flexWrap: "wrap",
+            gap: "10px 40px",
+          }}
+        >
+          <div style={{ flex: "0 0 60px", color: "#4d5a64" }}>01</div>
+          <h3
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "28px",
+              flex: "1 1 280px",
+            }}
+          >
+            Life comes first
+          </h3>
+          <p style={{ margin: "0", flex: "1.4 1 340px", fontSize: "17px", color: "#4d5a64" }}>
+            The wearable fits the person. The person never has to fit the wearable.
+          </p>
+        </div>
+        <div
+          style={{
+            borderTop: "1px solid #c9cfd3",
+            padding: "26px 0",
+            display: "flex",
+            flexWrap: "wrap",
+            gap: "10px 40px",
+          }}
+        >
+          <div style={{ flex: "0 0 60px", color: "#4d5a64" }}>02</div>
+          <h3
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "28px",
+              flex: "1 1 280px",
+            }}
+          >
+            Clinicians decide
+          </h3>
+          <p style={{ margin: "0", flex: "1.4 1 340px", fontSize: "17px", color: "#4d5a64" }}>
+            We bring information. The care team makes the call.
+          </p>
+        </div>
+        <div
+          style={{
+            borderTop: "1px solid #c9cfd3",
+            padding: "26px 0",
+            display: "flex",
+            flexWrap: "wrap",
+            gap: "10px 40px",
+          }}
+        >
+          <div style={{ flex: "0 0 60px", color: "#4d5a64" }}>03</div>
+          <h3
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "28px",
+              flex: "1 1 280px",
+            }}
+          >
+            Evidence before claims
+          </h3>
+          <p style={{ margin: "0", flex: "1.4 1 340px", fontSize: "17px", color: "#4d5a64" }}>
+            We say what we have shown, and nothing more.
+          </p>
+        </div>
+      </section>
+      <section
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "90px",
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "32px 60px",
+        }}
+      >
+        <div style={{ flex: "1 1 320px", display: "flex", flexDirection: "column", gap: "18px" }}>
+          <div
+            style={{
+              alignSelf: "flex-start",
+              background: "#e4e7e8",
+              color: "#0b131a",
+              borderRadius: "4px",
+              padding: "5px 12px",
+              fontSize: "14px",
+              fontWeight: "600",
+              letterSpacing: "-0.01em",
+            }}
+          >
+            Mentors
+          </div>
+          <h2
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "42px",
+            }}
+          >
+            The people who
+            <br />
+            keep us sharp
+          </h2>
+        </div>
+        <div
+          style={{
+            flex: "1.5 1 480px",
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fill, minmax(min(130px, 42%), 1fr))",
+            gap: "28px 20px",
+          }}
+        >
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tTorkild}
+              alt="Torkild"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Torkild</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Mentor</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tAnette}
+              alt="Anette"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Anette</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Mentor</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tMads}
+              alt="Mads"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Mads</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Mentor</div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
+            <img
+              src={tAmalie}
+              alt="Amalie"
+              style={{
+                width: "100%",
+                aspectRatio: "1 / 1",
+                objectFit: "cover",
+                borderRadius: "50%",
+                filter: "grayscale(1)",
+                marginBottom: "12px",
+              }}
+            />
+            <div style={{ fontWeight: "600" }}>Amalie</div>
+            <div style={{ fontSize: "14px", color: "#4d5a64" }}>Startup Coach</div>
+          </div>
+        </div>
+      </section>
+      <section
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "100px",
+          paddingBottom: "100px",
+        }}
+      >
+        <div
+          style={{
+            background: "#e9ebec",
+            borderRadius: "9px",
+            padding: "44px 40px",
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: "24px",
+          }}
+        >
+          <h2
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "38px",
+            }}
+          >
+            Want to join the team?
+          </h2>
+          <Link
+            to="/careers"
+            className="b"
+            style={{
+              display: "inline-block",
+              textDecoration: "none",
+              fontWeight: "500",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "49px",
+              padding: "0 38px",
+              borderRadius: "27px",
+              whiteSpace: "nowrap",
+              background: "#1f4460",
+              color: "#ffffff",
+              border: "1.5px solid #1f4460",
+            }}
+          >
+            View open roles
+          </Link>
         </div>
       </section>
     </Layout>

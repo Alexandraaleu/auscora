@@ -1,86 +1,172 @@
 import { Link } from "react-router-dom";
-import { Mail, MapPin, Phone } from "lucide-react";
+import auscoraWordmark from "@/assets/site/auscora-wordmark.png";
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
-
   return (
-    <footer className="border-t border-border bg-muted/30">
-      <div className="container mx-auto px-4 py-12 md:px-6 md:py-16">
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {/* Brand */}
-          <div className="space-y-4">
-            <Link to="/" className="flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
-                <span className="font-display text-lg font-bold text-primary-foreground">A</span>
-              </div>
-              <span className="font-display text-xl font-semibold tracking-tight text-foreground">
-                AUSCORA
-              </span>
-            </Link>
-            <p className="text-sm text-muted-foreground leading-relaxed">
-              Dedicated to advancing healthcare through innovative medical technology and excellence.
-            </p>
-          </div>
-
-          {/* Quick Links */}
-          <div className="space-y-4">
-            <h3 className="font-display font-semibold text-foreground">Quick Links</h3>
-            <nav className="flex flex-col gap-2">
-              <Link to="/" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                Home
-              </Link>
-              <Link to="/about" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                About Us
-              </Link>
-              <Link to="/careers" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                Careers
-              </Link>
-              <Link to="/contact" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                Contact
-              </Link>
-            </nav>
-          </div>
-
-          {/* Contact Info */}
-          <div className="space-y-4">
-            <h3 className="font-display font-semibold text-foreground">Contact</h3>
-            <div className="flex flex-col gap-3">
-              <a 
-                href="mailto:auscoradk@gmail.com" 
-                className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-              >
-                <Mail className="h-4 w-4" />
-                auscoradk@gmail.com
-              </a>
-              <a 
-                href="tel:+4550299813" 
-                className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-              >
-                <Phone className="h-4 w-4" />
-                +45 50 29 98 13
-              </a>
-              <div className="flex items-start gap-2 text-sm text-muted-foreground">
-                <MapPin className="h-4 w-4 mt-0.5 shrink-0" />
-                <span>Centrifugevej 374<br />2800 Kongens Lyngby</span>
-              </div>
+    <footer style={{ background: "#1f4460", color: "#ffffff" }}>
+      <div
+        style={{
+          maxWidth: "1360px",
+          margin: "0 auto",
+          paddingLeft: "24px",
+          paddingRight: "24px",
+          paddingTop: "104px",
+          paddingBottom: "88px",
+          display: "flex",
+          flexWrap: "wrap",
+          justifyContent: "space-between",
+          gap: "48px",
+        }}
+      >
+        <div
+          style={{
+            flex: "0 1 620px",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-start",
+            gap: "26px",
+          }}
+        >
+          <img
+            src={auscoraWordmark}
+            alt="AUSCORA"
+            style={{ width: "190px", height: "25px", filter: "brightness(0) invert(1)" }}
+          />
+          <h2
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "54px",
+              marginTop: "14px",
+            }}
+          >
+            Listening for
+            <br />
+            what comes next.
+          </h2>
+          <p
+            style={{ margin: "0", maxWidth: "520px", fontSize: "17px", lineHeight: "1.35", color: "#a9b4bc" }}
+          >
+            Continuous monitoring for people living with COPD, built with clinicians.
+          </p>
+          <Link
+            to="/contact"
+            className="b"
+            style={{
+              display: "inline-block",
+              textDecoration: "none",
+              fontWeight: "500",
+              fontSize: "16px",
+              letterSpacing: "-0.02em",
+              lineHeight: "49px",
+              padding: "0 38px",
+              borderRadius: "27px",
+              whiteSpace: "nowrap",
+              background: "#ffffff",
+              color: "#1f4460",
+              border: "1.5px solid #ffffff",
+            }}
+          >
+            Talk to us
+          </Link>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://www.linkedin.com/company/auscora"
+            style={{ color: "#ffffff", fontSize: "16px" }}
+          >
+            LinkedIn
+          </a>
+          <div
+            style={{
+              alignSelf: "stretch",
+              display: "flex",
+              flexWrap: "wrap",
+              justifyContent: "space-between",
+              gap: "16px 48px",
+              fontSize: "16px",
+              lineHeight: "1.35",
+              color: "#a9b4bc",
+            }}
+          >
+            <a href="mailto:auscoradk@gmail.com" style={{ textDecoration: "none", color: "#a9b4bc" }}>
+              auscoradk@gmail.com
+            </a>
+            <div>
+              CVR: 46721063
+              <br />
+              Centrifugevej 374
+              <br />
+              2800 Kongens Lyngby
             </div>
           </div>
-        </div>
-
-        {/* Bottom Bar */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 md:flex-row">
-          <p className="text-sm text-muted-foreground">
-            © {currentYear} AUSCORA. All rights reserved.
-          </p>
-          <div className="flex gap-6">
-            <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-              Privacy Policy
-            </a>
-            <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-              Terms of Service
-            </a>
+          <div style={{ fontSize: "13px", color: "#a9b4bc" }}>
+            Main photo: SHVETS production, Pexels. Other photo created with AI
           </div>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          <Link
+            to="/"
+            style={{
+              textDecoration: "none",
+              color: "#c6cfd5",
+              fontSize: "19px",
+              letterSpacing: "-0.03em",
+              lineHeight: "1.7",
+            }}
+          >
+            Home
+          </Link>
+          <Link
+            to="/team"
+            style={{
+              textDecoration: "none",
+              color: "#c6cfd5",
+              fontSize: "19px",
+              letterSpacing: "-0.03em",
+              lineHeight: "1.7",
+            }}
+          >
+            Team
+          </Link>
+          <Link
+            to="/vision"
+            style={{
+              textDecoration: "none",
+              color: "#c6cfd5",
+              fontSize: "19px",
+              letterSpacing: "-0.03em",
+              lineHeight: "1.7",
+            }}
+          >
+            Vision
+          </Link>
+          <Link
+            to="/careers"
+            style={{
+              textDecoration: "none",
+              color: "#c6cfd5",
+              fontSize: "19px",
+              letterSpacing: "-0.03em",
+              lineHeight: "1.7",
+            }}
+          >
+            Careers
+          </Link>
+          <Link
+            to="/contact"
+            style={{
+              textDecoration: "none",
+              color: "#c6cfd5",
+              fontSize: "19px",
+              letterSpacing: "-0.03em",
+              lineHeight: "1.7",
+            }}
+          >
+            Contact
+          </Link>
         </div>
       </div>
     </footer>
