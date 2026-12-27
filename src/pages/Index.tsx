@@ -9,6 +9,9 @@ import christianNielsensFond from "@/assets/site/christian-nielsens-fond.png";
 import mollerensFond from "@/assets/site/mollerens-fond.png";
 import ottoBruunsFond from "@/assets/site/otto-bruuns-fond.png";
 import mikrolegat from "@/assets/site/mikrolegat.png";
+import cHome from "@/assets/site/c-home.jpg";
+import cChange from "@/assets/site/c-change.jpg";
+import cDecides from "@/assets/site/c-decides.jpg";
 import careAi from "@/assets/site/care-ai.jpg";
 
 const Index = () => {
@@ -185,31 +188,35 @@ const Index = () => {
                 gap: "72px",
               }}
             >
-              <img src={dtu} alt="DTU" style={{ height: "46px", width: "auto", filter: "grayscale(1)" }} />
+              <img
+                src={dtu}
+                alt="DTU"
+                style={{ height: "50px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
+              />
               <img
                 src={bioinnovation}
                 alt="BioInnovation Institute"
-                style={{ height: "32px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "30px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={christianNielsensFond}
                 alt="Christian Nielsens Fond"
-                style={{ height: "44px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "48px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={mollerensFond}
                 alt="Møllerens Fond"
-                style={{ height: "50px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "38px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={ottoBruunsFond}
                 alt="Otto Bruuns Fond"
-                style={{ height: "22px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "25px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={mikrolegat}
                 alt="Mikrolegat"
-                style={{ height: "38px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "41px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
             </div>
             <div
@@ -225,49 +232,39 @@ const Index = () => {
                 gap: "72px",
               }}
             >
-              <img src={dtu} alt="" style={{ height: "46px", width: "auto", filter: "grayscale(1)" }} />
+              <img
+                src={dtu}
+                alt=""
+                style={{ height: "50px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
+              />
               <img
                 src={bioinnovation}
                 alt=""
-                style={{ height: "32px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "30px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={christianNielsensFond}
                 alt=""
-                style={{ height: "44px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "48px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={mollerensFond}
                 alt=""
-                style={{ height: "50px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "38px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={ottoBruunsFond}
                 alt=""
-                style={{ height: "22px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "25px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
               <img
                 src={mikrolegat}
                 alt=""
-                style={{ height: "38px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "41px", width: "auto", filter: "grayscale(1)", opacity: "0.8" }}
               />
             </div>
           </div>
         </section>
-        <div
-          style={{
-            alignSelf: "flex-start",
-            background: "#eef3f6",
-            color: "#1f4460",
-            borderRadius: "4px",
-            padding: "5px 12px",
-            fontSize: "14px",
-            fontWeight: "600",
-            letterSpacing: "-0.01em",
-          }}
-        >
-          The product
-        </div>
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", gap: "32px 60px" }}>
           <div
             style={{
@@ -520,32 +517,33 @@ const Index = () => {
                 style={{
                   position: "relative",
                   overflow: "hidden",
-                  height: "386px",
+                  height: "440px",
+                  boxSizing: "border-box",
+                  paddingBottom: "18px",
                   borderRadius: "9px",
-                  backgroundColor: "#53636f",
+                  backgroundColor: "#d5dadd",
                   display: "flex",
-                  alignItems: "center",
+                  alignItems: "flex-end",
                   justifyContent: "center",
                   marginBottom: "10px",
                 }}
               >
                 <img
-                  src={careAi}
-                  alt=""
+                  src={cHome}
+                  alt="An older man at home on his sofa"
                   style={{
                     position: "absolute",
-                    inset: "-40px",
-                    width: "calc(100% + 80px)",
-                    height: "calc(100% + 80px)",
+                    inset: "0",
+                    width: "100%",
+                    height: "100%",
                     objectFit: "cover",
-                    objectPosition: "80% 50%",
-                    filter: "blur(22px) brightness(1.15)",
+                    objectPosition: "50% 0%",
                   }}
                 />
                 <div
                   style={{
                     position: "relative",
-                    width: "78%",
+                    width: "86%",
                     display: "flex",
                     flexDirection: "column",
                     gap: "10px",
@@ -716,32 +714,33 @@ const Index = () => {
                 style={{
                   position: "relative",
                   overflow: "hidden",
-                  height: "386px",
+                  height: "440px",
+                  boxSizing: "border-box",
+                  paddingBottom: "18px",
                   borderRadius: "9px",
-                  backgroundColor: "#53636f",
+                  backgroundColor: "#d5dadd",
                   display: "flex",
-                  alignItems: "center",
+                  alignItems: "flex-end",
                   justifyContent: "center",
                   marginBottom: "10px",
                 }}
               >
                 <img
-                  src={careAi}
-                  alt=""
+                  src={cChange}
+                  alt="A clinician reading on her laptop"
                   style={{
                     position: "absolute",
-                    inset: "-40px",
-                    width: "calc(100% + 80px)",
-                    height: "calc(100% + 80px)",
+                    inset: "0",
+                    width: "100%",
+                    height: "100%",
                     objectFit: "cover",
-                    objectPosition: "80% 50%",
-                    filter: "blur(22px) brightness(1.15)",
+                    objectPosition: "60% 0%",
                   }}
                 />
                 <div
                   style={{
                     position: "relative",
-                    width: "78%",
+                    width: "86%",
                     display: "flex",
                     flexDirection: "column",
                     gap: "10px",
@@ -794,32 +793,33 @@ const Index = () => {
                 style={{
                   position: "relative",
                   overflow: "hidden",
-                  height: "386px",
+                  height: "440px",
+                  boxSizing: "border-box",
+                  paddingBottom: "18px",
                   borderRadius: "9px",
-                  backgroundColor: "#53636f",
+                  backgroundColor: "#d5dadd",
                   display: "flex",
-                  alignItems: "center",
+                  alignItems: "flex-end",
                   justifyContent: "center",
                   marginBottom: "10px",
                 }}
               >
                 <img
-                  src={careAi}
-                  alt=""
+                  src={cDecides}
+                  alt="A clinician taking notes at his desk"
                   style={{
                     position: "absolute",
-                    inset: "-40px",
-                    width: "calc(100% + 80px)",
-                    height: "calc(100% + 80px)",
+                    inset: "0",
+                    width: "100%",
+                    height: "100%",
                     objectFit: "cover",
-                    objectPosition: "80% 50%",
-                    filter: "blur(22px) brightness(1.15)",
+                    objectPosition: "30% 0%",
                   }}
                 />
                 <div
                   style={{
                     position: "relative",
-                    width: "78%",
+                    width: "86%",
                     display: "flex",
                     flexDirection: "column",
                     gap: "10px",
@@ -873,20 +873,6 @@ const Index = () => {
           gap: "18px",
         }}
       >
-        <div
-          style={{
-            alignSelf: "flex-start",
-            background: "#eef3f6",
-            color: "#1f4460",
-            borderRadius: "4px",
-            padding: "5px 12px",
-            fontSize: "14px",
-            fontWeight: "600",
-            letterSpacing: "-0.01em",
-          }}
-        >
-          Why it matters
-        </div>
         <div
           style={{
             display: "flex",

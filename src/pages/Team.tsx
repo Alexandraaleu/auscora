@@ -52,20 +52,6 @@ const Team = () => {
           gap: "18px",
         }}
       >
-        <div
-          style={{
-            alignSelf: "flex-start",
-            background: "#eef3f6",
-            color: "#1f4460",
-            borderRadius: "4px",
-            padding: "5px 12px",
-            fontSize: "14px",
-            fontWeight: "600",
-            letterSpacing: "-0.01em",
-          }}
-        >
-          Co-founders
-        </div>
         <h1
           style={{
             margin: "0",
@@ -91,7 +77,7 @@ const Team = () => {
             AUSCORA
           </span>
         </h1>
-        <div style={{ marginTop: "24px", display: "flex", flexWrap: "wrap", gap: "24px" }}>
+        <div className="tm" style={{ marginTop: "24px", display: "grid", gap: "24px" }}>
           <div style={{ flex: "1 1 260px", display: "flex", flexDirection: "column", gap: "16px" }}>
             <img
               src={founderAlexandra}
@@ -554,20 +540,6 @@ const Team = () => {
             gap: "20px",
           }}
         >
-          <div
-            style={{
-              alignSelf: "flex-start",
-              background: "#eef3f6",
-              color: "#1f4460",
-              borderRadius: "4px",
-              padding: "5px 12px",
-              fontSize: "14px",
-              fontWeight: "600",
-              letterSpacing: "-0.01em",
-            }}
-          >
-            Contact
-          </div>
           <h2
             style={{
               margin: "0",
@@ -716,6 +688,26 @@ const Team = () => {
               by emailing auscoradk@gmail.com.
             </span>
           </label>
+          <details style={{ fontSize: "14px", color: "#4d5a64" }}>
+            <summary style={{ cursor: "pointer", color: "#1f4460", fontWeight: "500", minHeight: "24px" }}>
+              How we use your details
+            </summary>
+            <p style={{ margin: "10px 0 0", lineHeight: "1.5" }}>
+              AUSCORA ApS (CVR 46721063) is responsible for your data. We store your email, your message, your
+              consent, the time and the page you wrote from, to reply to you or to send you news about our
+              product if you joined the waiting list. The legal basis is your consent (GDPR Article 6(1)(a)),
+              and you can withdraw it at any time.
+            </p>
+            <p style={{ margin: "10px 0 0", lineHeight: "1.5" }}>
+              Messages are kept in Google Sheets and the website is hosted by Netlify; both may process data
+              outside the EU. We keep your details until you ask us to delete them, or until we no longer need
+              them. Please do not send health information here.
+            </p>
+            <p style={{ margin: "10px 0 0", lineHeight: "1.5" }}>
+              You can ask to see, correct, delete, restrict or get a copy of your data at auscoradk@gmail.com,
+              or complain to the Danish Data Protection Agency at datatilsynet.dk.
+            </p>
+          </details>
           <button
             className="b"
             type="submit"

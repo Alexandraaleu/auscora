@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
 import Layout from "@/components/Layout";
 import careAi from "@/assets/site/care-ai.jpg";
+import vDaily from "@/assets/site/v-daily.jpg";
+import vHome from "@/assets/site/v-home.jpg";
+import vShared from "@/assets/site/v-shared.jpg";
 
 const Vision = () => {
   return (
@@ -18,20 +21,6 @@ const Vision = () => {
           gap: "18px",
         }}
       >
-        <div
-          style={{
-            alignSelf: "flex-start",
-            background: "#eef3f6",
-            color: "#1f4460",
-            borderRadius: "4px",
-            padding: "5px 12px",
-            fontSize: "14px",
-            fontWeight: "600",
-            letterSpacing: "-0.01em",
-          }}
-        >
-          Our vision
-        </div>
         <div
           style={{
             display: "flex",
@@ -160,30 +149,38 @@ const Vision = () => {
             <div
               style={{
                 flex: "1 1 300px",
-                minHeight: "420px",
+                minHeight: "460px",
                 boxSizing: "border-box",
                 position: "relative",
                 overflow: "hidden",
-                backgroundColor: "#d9d6d2",
-                color: "#0b131a",
+                backgroundColor: "#1f4460",
+                color: "#ffffff",
                 borderRadius: "18px",
-                padding: "34px 26px",
+                padding: "34px 26px 28px",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "flex-end",
               }}
             >
               <img
-                src={careAi}
-                alt=""
+                src={vDaily}
+                alt="An older man reading at home"
                 style={{
                   position: "absolute",
-                  inset: "-40px",
-                  width: "calc(100% + 80px)",
-                  height: "calc(100% + 80px)",
-                  maxWidth: "none",
+                  inset: "0",
+                  width: "100%",
+                  height: "100%",
                   objectFit: "cover",
-                  objectPosition: "52% 50%",
-                  filter: "blur(22px) brightness(1.15)",
+                  objectPosition: "40% 30%",
                 }}
               />
+              <div
+                style={{
+                  position: "absolute",
+                  inset: "0",
+                  background: "linear-gradient(180deg, rgba(11,19,26,0) 35%, rgba(11,19,26,0.78) 100%)",
+                }}
+              ></div>
               <h3
                 style={{
                   position: "relative",
@@ -203,30 +200,38 @@ const Vision = () => {
             <div
               style={{
                 flex: "1 1 300px",
-                minHeight: "420px",
+                minHeight: "460px",
                 boxSizing: "border-box",
                 position: "relative",
                 overflow: "hidden",
-                backgroundColor: "#d9d6d2",
-                color: "#0b131a",
+                backgroundColor: "#1f4460",
+                color: "#ffffff",
                 borderRadius: "18px",
-                padding: "34px 26px",
+                padding: "34px 26px 28px",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "flex-end",
               }}
             >
               <img
-                src={careAi}
-                alt=""
+                src={vHome}
+                alt="An older man sitting on his sofa"
                 style={{
                   position: "absolute",
-                  inset: "-40px",
-                  width: "calc(100% + 80px)",
-                  height: "calc(100% + 80px)",
-                  maxWidth: "none",
+                  inset: "0",
+                  width: "100%",
+                  height: "100%",
                   objectFit: "cover",
-                  objectPosition: "52% 50%",
-                  filter: "blur(22px) brightness(1.15)",
+                  objectPosition: "62% 40%",
                 }}
               />
+              <div
+                style={{
+                  position: "absolute",
+                  inset: "0",
+                  background: "linear-gradient(180deg, rgba(11,19,26,0) 35%, rgba(11,19,26,0.78) 100%)",
+                }}
+              ></div>
               <h3
                 style={{
                   position: "relative",
@@ -244,30 +249,38 @@ const Vision = () => {
             <div
               style={{
                 flex: "1 1 300px",
-                minHeight: "420px",
+                minHeight: "460px",
                 boxSizing: "border-box",
                 position: "relative",
                 overflow: "hidden",
-                backgroundColor: "#d9d6d2",
-                color: "#0b131a",
+                backgroundColor: "#1f4460",
+                color: "#ffffff",
                 borderRadius: "18px",
-                padding: "34px 26px",
+                padding: "34px 26px 28px",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "flex-end",
               }}
             >
               <img
-                src={careAi}
-                alt=""
+                src={vShared}
+                alt="Two clinicians going through a tablet and a laptop together"
                 style={{
                   position: "absolute",
-                  inset: "-40px",
-                  width: "calc(100% + 80px)",
-                  height: "calc(100% + 80px)",
-                  maxWidth: "none",
+                  inset: "0",
+                  width: "100%",
+                  height: "100%",
                   objectFit: "cover",
-                  objectPosition: "52% 50%",
-                  filter: "blur(22px) brightness(1.15)",
+                  objectPosition: "60% 20%",
                 }}
               />
+              <div
+                style={{
+                  position: "absolute",
+                  inset: "0",
+                  background: "linear-gradient(180deg, rgba(11,19,26,0) 35%, rgba(11,19,26,0.78) 100%)",
+                }}
+              ></div>
               <h3
                 style={{
                   position: "relative",
@@ -299,20 +312,6 @@ const Vision = () => {
           gap: "18px",
         }}
       >
-        <div
-          style={{
-            alignSelf: "flex-start",
-            background: "#eef3f6",
-            color: "#1f4460",
-            borderRadius: "4px",
-            padding: "5px 12px",
-            fontSize: "14px",
-            fontWeight: "600",
-            letterSpacing: "-0.01em",
-          }}
-        >
-          The impact of COPD
-        </div>
         <h2
           style={{
             margin: "0",
@@ -324,27 +323,41 @@ const Vision = () => {
         >
           Why we do this.
         </h2>
-        <div style={{ marginTop: "30px", display: "flex", flexWrap: "wrap", gap: "32px 24px" }}>
+        <div
+          style={{
+            marginTop: "30px",
+            display: "flex",
+            flexWrap: "wrap",
+            gap: "32px 24px",
+            textAlign: "center",
+          }}
+        >
           <div style={{ flex: "1 1 260px", borderTop: "1px solid #e1e6e9", paddingTop: "20px" }}>
-            <div style={{ fontSize: "82px", fontWeight: "500", letterSpacing: "-0.035em", lineHeight: "1" }}>
-              3.4M
+            <div
+              style={{
+                fontSize: "clamp(56px, 17vw, 82px)",
+                fontWeight: "500",
+                letterSpacing: "-0.035em",
+                lineHeight: "1",
+              }}
+            >
+              3,400,000
             </div>
             <p style={{ margin: "14px 0 0", fontSize: "17px", color: "#4d5a64" }}>deaths from COPD in 2023</p>
           </div>
           <div style={{ flex: "1 1 260px", borderTop: "1px solid #e1e6e9", paddingTop: "20px" }}>
-            <div style={{ fontSize: "82px", fontWeight: "500", letterSpacing: "-0.035em", lineHeight: "1" }}>
+            <div
+              style={{
+                fontSize: "clamp(56px, 17vw, 82px)",
+                fontWeight: "500",
+                letterSpacing: "-0.035em",
+                lineHeight: "1",
+              }}
+            >
               3rd
             </div>
             <p style={{ margin: "14px 0 0", fontSize: "17px", color: "#4d5a64" }}>
               leading cause of death worldwide
-            </p>
-          </div>
-          <div style={{ flex: "1 1 260px", borderTop: "1px solid #e1e6e9", paddingTop: "20px" }}>
-            <div style={{ fontSize: "82px", fontWeight: "500", letterSpacing: "-0.035em", lineHeight: "1" }}>
-              6%
-            </div>
-            <p style={{ margin: "14px 0 0", fontSize: "17px", color: "#4d5a64" }}>
-              of all deaths globally, approximately
             </p>
           </div>
         </div>

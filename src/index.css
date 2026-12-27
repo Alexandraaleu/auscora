@@ -205,6 +205,9 @@
 .site main { animation: page .5s ease-out both; }
 @keyframes page { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .site main { animation: none; } }
+.tm{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.tm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.tm{grid-template-columns:minmax(0,1fr)}}
 .site-bar { position: sticky; top: 0; z-index: 10; padding: 9px 1.2% 0; }
 .site section[id] { scroll-margin-top: 90px; }
 .hero-wrap { background: #353a3d; margin-top: -76px; }
