@@ -179,7 +179,7 @@
   }
 }
 /* Site pages */
-.site { background: #ffffff; color: #0b131a; font-family: "Inter Tight", Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.45; overflow-x: hidden; }
+.site { background: #ffffff; color: #0b131a; font-family: "Inter Tight", Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.45; overflow-x: clip; }
 .site h1, .site h2, .site h3 { font-family: inherit; }
 .site img, .site svg { max-width: none; }
 .site a { color: #0b131a; text-decoration: underline; }
@@ -196,6 +196,13 @@
 @keyframes ring{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}
 .r{animation:ring 6s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.r{animation:none}}
+.site-bar { position: sticky; top: 0; z-index: 10; padding: 9px 1.2% 0; }
+.site section[id] { scroll-margin-top: 90px; }
+.hero-wrap { background: #0b131a; margin-top: -76px; padding-top: 35px; }
+.p1{animation:p1 18s ease-in-out infinite}.p2{animation:p2 18s ease-in-out infinite}
+@keyframes p1{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes p2{0%,38%{opacity:0;transform:scale(1.12)}50%,88%{opacity:1}94%{transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.p1,.p2{animation:none}}
 @media (max-width: 720px) {
   .site h1 { font-size: clamp(38px, 11vw, 54px) !important; }
   .site h2 { font-size: clamp(32px, 9vw, 44px) !important; }
@@ -203,6 +210,9 @@
 
 @media (max-width: 720px) {
   .hero-photo { object-position: 84% 0% !important; }
+  .p2 { object-position: 76% 20% !important; }
+  .hero-wrap { margin-top: -108px; padding-top: 66px; }
+  .site section[id] { scroll-margin-top: 116px; }
   .site header nav { order: 3; flex: 1 1 100%; }
   .site header > a, .site header > div { flex: 0 0 auto !important; }
 }

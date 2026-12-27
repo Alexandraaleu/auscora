@@ -8,163 +8,110 @@ const Footer = () => {
         style={{
           maxWidth: "1360px",
           margin: "0 auto",
-          paddingLeft: "24px",
-          paddingRight: "24px",
-          paddingTop: "64px",
-          paddingBottom: "48px",
+          padding: "28px 24px 24px",
           display: "flex",
-          flexWrap: "wrap",
-          justifyContent: "space-between",
-          gap: "48px",
+          flexDirection: "column",
+          gap: "18px",
         }}
       >
         <div
           style={{
-            flex: "0 1 520px",
             display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-start",
-            gap: "18px",
+            flexWrap: "wrap",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: "16px 32px",
           }}
         >
-          <img
-            src={auscoraWordmark}
-            alt="AUSCORA"
-            style={{ width: "152px", height: "20px", filter: "brightness(0) invert(1)" }}
-          />
-          <h2
-            style={{
-              margin: "0",
-              fontWeight: "500",
-              letterSpacing: "-0.025em",
-              lineHeight: "1.06",
-              fontSize: "36px",
-              marginTop: "4px",
-            }}
-          >
-            Listening for
-            <br />
-            what comes next.
-          </h2>
-          <p
-            style={{ margin: "0", maxWidth: "520px", fontSize: "17px", lineHeight: "1.35", color: "#a9b4bc" }}
-          >
-            Continuous monitoring for people living with COPD, built with clinicians.
-          </p>
-          <Link
-            to="/contact"
-            className="b"
-            style={{
-              display: "inline-block",
-              textDecoration: "none",
-              fontWeight: "500",
-              fontSize: "16px",
-              letterSpacing: "-0.02em",
-              lineHeight: "49px",
-              padding: "0 38px",
-              borderRadius: "27px",
-              whiteSpace: "nowrap",
-              background: "#ffffff",
-              color: "#1f4460",
-              border: "1.5px solid #ffffff",
-            }}
-          >
-            Talk to us
+          <Link to="/" style={{ display: "flex" }}>
+            <img
+              src={auscoraWordmark}
+              alt="AUSCORA"
+              style={{ width: "137px", height: "18px", filter: "brightness(0) invert(1)" }}
+            />
           </Link>
-          <a
-            target="_blank"
-            rel="noopener noreferrer"
-            href="https://www.linkedin.com/company/auscora"
-            style={{ color: "#ffffff", fontSize: "16px" }}
-          >
-            LinkedIn
-          </a>
-          <div
-            style={{
-              alignSelf: "stretch",
-              display: "flex",
-              flexWrap: "wrap",
-              justifyContent: "space-between",
-              gap: "16px 48px",
-              fontSize: "16px",
-              lineHeight: "1.35",
-              color: "#a9b4bc",
-            }}
-          >
-            <a href="mailto:auscoradk@gmail.com" style={{ textDecoration: "none", color: "#a9b4bc" }}>
+          <nav aria-label="Footer" style={{ display: "flex", flexWrap: "wrap", gap: "8px 26px" }}>
+            <Link
+              to="/"
+              style={{
+                textDecoration: "none",
+                color: "#d5dde2",
+                fontSize: "15px",
+                fontWeight: "500",
+                letterSpacing: "-0.01em",
+              }}
+            >
+              Home
+            </Link>
+            <Link
+              to="/team"
+              style={{
+                textDecoration: "none",
+                color: "#d5dde2",
+                fontSize: "15px",
+                fontWeight: "500",
+                letterSpacing: "-0.01em",
+              }}
+            >
+              Team
+            </Link>
+            <Link
+              to="/vision"
+              style={{
+                textDecoration: "none",
+                color: "#d5dde2",
+                fontSize: "15px",
+                fontWeight: "500",
+                letterSpacing: "-0.01em",
+              }}
+            >
+              Vision
+            </Link>
+          </nav>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 26px" }}>
+            <a
+              href="mailto:auscoradk@gmail.com"
+              style={{
+                textDecoration: "none",
+                color: "#d5dde2",
+                fontSize: "15px",
+                fontWeight: "500",
+                letterSpacing: "-0.01em",
+              }}
+            >
               auscoradk@gmail.com
             </a>
-            <div>
-              CVR: 46721063
-              <br />
-              Centrifugevej 374
-              <br />
-              2800 Kongens Lyngby
-            </div>
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://www.linkedin.com/company/auscora"
+              style={{
+                textDecoration: "none",
+                color: "#d5dde2",
+                fontSize: "15px",
+                fontWeight: "500",
+                letterSpacing: "-0.01em",
+              }}
+            >
+              LinkedIn
+            </a>
           </div>
-          <div style={{ fontSize: "13px", color: "#a9b4bc" }}>Some images created with AI</div>
         </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <Link
-            to="/"
-            style={{
-              textDecoration: "none",
-              color: "#c6cfd5",
-              fontSize: "16px",
-              letterSpacing: "-0.02em",
-              lineHeight: "1.8",
-            }}
-          >
-            Home
-          </Link>
-          <Link
-            to="/team"
-            style={{
-              textDecoration: "none",
-              color: "#c6cfd5",
-              fontSize: "16px",
-              letterSpacing: "-0.02em",
-              lineHeight: "1.8",
-            }}
-          >
-            Team
-          </Link>
-          <Link
-            to="/vision"
-            style={{
-              textDecoration: "none",
-              color: "#c6cfd5",
-              fontSize: "16px",
-              letterSpacing: "-0.02em",
-              lineHeight: "1.8",
-            }}
-          >
-            Vision
-          </Link>
-          <Link
-            to="/careers"
-            style={{
-              textDecoration: "none",
-              color: "#c6cfd5",
-              fontSize: "16px",
-              letterSpacing: "-0.02em",
-              lineHeight: "1.8",
-            }}
-          >
-            Careers
-          </Link>
-          <Link
-            to="/contact"
-            style={{
-              textDecoration: "none",
-              color: "#c6cfd5",
-              fontSize: "16px",
-              letterSpacing: "-0.02em",
-              lineHeight: "1.8",
-            }}
-          >
-            Contact
-          </Link>
+        <div
+          style={{
+            borderTop: "1px solid #3a5f7a",
+            paddingTop: "14px",
+            display: "flex",
+            flexWrap: "wrap",
+            justifyContent: "space-between",
+            gap: "6px 32px",
+            fontSize: "13px",
+            color: "#b9c6cf",
+          }}
+        >
+          <span>AUSCORA ApS, CVR 46721063</span>
+          <span>Centrifugevej 374, 2800 Kongens Lyngby</span>
+          <span>Some images created with AI</span>
         </div>
       </div>
     </footer>

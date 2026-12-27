@@ -12,6 +12,7 @@ const Vision = () => {
           paddingLeft: "24px",
           paddingRight: "24px",
           paddingTop: "120px",
+          paddingBottom: "96px",
           display: "flex",
           flexDirection: "column",
           gap: "18px",
@@ -67,7 +68,7 @@ const Vision = () => {
             </span>
           </h1>
           <Link
-            to="/careers"
+            to="/team#roles"
             className="b"
             style={{
               display: "inline-block",
@@ -84,25 +85,17 @@ const Vision = () => {
               border: "1.5px solid #1f4460",
             }}
           >
-            Careers
+            Join us
           </Link>
         </div>
         <div style={{ marginTop: "14px", display: "flex", flexWrap: "wrap", gap: "10px" }}>
           <div style={{ flex: "1 1 320px", display: "flex", flexDirection: "column", gap: "10px" }}>
-            <div
-              style={{
-                flex: "1 1 auto",
-                background: "#e9ebec",
-                borderRadius: "9px",
-                padding: "24px",
-                fontSize: "25px",
-                lineHeight: "1.24",
-                letterSpacing: "-0.015em",
-              }}
-            >
-              People with COPD spend most of their lives away from the clinic. That is where flare-ups begin.
-              Our mission is to give care teams a view of those days, so they can act before a change becomes
-              an emergency.
+            <div style={{ flex: "1 1 auto", background: "#e9ebec", borderRadius: "9px", padding: "24px" }}>
+              <p style={{ margin: "0", fontSize: "25px", lineHeight: "1.24", letterSpacing: "-0.015em" }}>
+                People with COPD spend most of their lives away from the clinic. That is where flare-ups
+                begin. Our mission is to give care teams a view of those days, so they can act before a change
+                becomes an emergency.
+              </p>
             </div>
           </div>
           <img
@@ -117,6 +110,170 @@ const Vision = () => {
               borderRadius: "9px",
             }}
           />
+        </div>
+      </section>
+      <section
+        style={{
+          fontFamily: "'Inter Tight', Inter, system-ui, sans-serif",
+          fontSize: "16px",
+          lineHeight: "1.45",
+          color: "#0b131a",
+          background: "#f5f6f6",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1310px",
+            margin: "0 auto",
+            padding: "72px 24px 90px",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            gap: "44px",
+          }}
+        >
+          <h2
+            style={{
+              margin: "0",
+              fontWeight: "500",
+              letterSpacing: "-0.025em",
+              lineHeight: "1.06",
+              fontSize: "46px",
+              maxWidth: "480px",
+              textAlign: "center",
+            }}
+          >
+            Care between
+            <br />
+            the check-ups.
+          </h2>
+          <div style={{ alignSelf: "stretch", display: "flex", flexWrap: "wrap", gap: "16px" }}>
+            <div
+              style={{
+                flex: "1 1 300px",
+                minHeight: "420px",
+                boxSizing: "border-box",
+                position: "relative",
+                overflow: "hidden",
+                backgroundColor: "#d9d6d2",
+                color: "#0b131a",
+                borderRadius: "18px",
+                padding: "34px 26px",
+              }}
+            >
+              <img
+                src={careAi}
+                alt=""
+                style={{
+                  position: "absolute",
+                  inset: "-40px",
+                  width: "calc(100% + 80px)",
+                  height: "calc(100% + 80px)",
+                  maxWidth: "none",
+                  objectFit: "cover",
+                  objectPosition: "52% 50%",
+                  filter: "blur(22px) brightness(1.15)",
+                }}
+              />
+              <h3
+                style={{
+                  position: "relative",
+                  margin: "0",
+                  fontWeight: "500",
+                  letterSpacing: "-0.03em",
+                  lineHeight: "1.06",
+                  fontSize: "62px",
+                }}
+              >
+                Daily
+              </h3>
+              <p style={{ position: "relative", margin: "16px 0 0", fontSize: "17px" }}>
+                Not once every few months
+              </p>
+            </div>
+            <div
+              style={{
+                flex: "1 1 300px",
+                minHeight: "420px",
+                boxSizing: "border-box",
+                position: "relative",
+                overflow: "hidden",
+                backgroundColor: "#d9d6d2",
+                color: "#0b131a",
+                borderRadius: "18px",
+                padding: "34px 26px",
+              }}
+            >
+              <img
+                src={careAi}
+                alt=""
+                style={{
+                  position: "absolute",
+                  inset: "-40px",
+                  width: "calc(100% + 80px)",
+                  height: "calc(100% + 80px)",
+                  maxWidth: "none",
+                  objectFit: "cover",
+                  objectPosition: "52% 50%",
+                  filter: "blur(22px) brightness(1.15)",
+                }}
+              />
+              <h3
+                style={{
+                  position: "relative",
+                  margin: "0",
+                  fontWeight: "500",
+                  letterSpacing: "-0.03em",
+                  lineHeight: "1.06",
+                  fontSize: "62px",
+                }}
+              >
+                At home
+              </h3>
+              <p style={{ position: "relative", margin: "16px 0 0", fontSize: "17px" }}>Where life happens</p>
+            </div>
+            <div
+              style={{
+                flex: "1 1 300px",
+                minHeight: "420px",
+                boxSizing: "border-box",
+                position: "relative",
+                overflow: "hidden",
+                backgroundColor: "#d9d6d2",
+                color: "#0b131a",
+                borderRadius: "18px",
+                padding: "34px 26px",
+              }}
+            >
+              <img
+                src={careAi}
+                alt=""
+                style={{
+                  position: "absolute",
+                  inset: "-40px",
+                  width: "calc(100% + 80px)",
+                  height: "calc(100% + 80px)",
+                  maxWidth: "none",
+                  objectFit: "cover",
+                  objectPosition: "52% 50%",
+                  filter: "blur(22px) brightness(1.15)",
+                }}
+              />
+              <h3
+                style={{
+                  position: "relative",
+                  margin: "0",
+                  fontWeight: "500",
+                  letterSpacing: "-0.03em",
+                  lineHeight: "1.06",
+                  fontSize: "62px",
+                }}
+              >
+                Shared
+              </h3>
+              <p style={{ position: "relative", margin: "16px 0 0", fontSize: "17px" }}>With the care team</p>
+            </div>
+          </div>
         </div>
       </section>
       <section

@@ -1,137 +1,153 @@
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import Layout from "@/components/Layout";
-import dtuSkylab from "@/assets/site/dtu-skylab.png";
+import hero from "@/assets/site/hero.jpg";
+import hero2 from "@/assets/site/hero-2.jpg";
+import dtu from "@/assets/site/dtu.png";
 import bioinnovation from "@/assets/site/bioinnovation.png";
 import christianNielsensFond from "@/assets/site/christian-nielsens-fond.png";
-import ottoMonstedFond from "@/assets/site/otto-monsted-fond.png";
+import mollerensFond from "@/assets/site/mollerens-fond.png";
 import ottoBruunsFond from "@/assets/site/otto-bruuns-fond.png";
 import mikrolegat from "@/assets/site/mikrolegat.png";
 import careAi from "@/assets/site/care-ai.jpg";
-import hero from "@/assets/site/hero.jpg";
 
 const Index = () => {
   const [open, setOpen] = useState(1);
   const toggle = (i: number) => setOpen(open === i ? 0 : i);
   return (
-    <Layout
-      hero={
-        <>
-          <section
+    <Layout>
+      <div className="hero-wrap">
+        <section
+          style={{
+            position: "relative",
+            margin: "0 1%",
+            minHeight: "850px",
+            overflow: "hidden",
+            backgroundColor: "#1f4460",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          <img
+            className="p1 hero-photo"
+            src={hero}
+            alt="A nurse and an older man smiling as they talk"
+            style={{
+              position: "absolute",
+              left: "0",
+              top: "40px",
+              width: "100%",
+              height: "calc(100% - 40px)",
+              objectFit: "cover",
+              filter: "brightness(0.44)",
+              objectPosition: "50% 0%",
+              transformOrigin: "50% 20%",
+            }}
+          />
+          <img
+            className="p2"
+            src={hero2}
+            alt="A clinician taking notes as a man talks on his sofa"
+            style={{
+              position: "absolute",
+              left: "0",
+              top: "40px",
+              width: "100%",
+              height: "calc(100% - 40px)",
+              objectFit: "cover",
+              filter: "brightness(0.37) saturate(0.5)",
+              objectPosition: "50% 20%",
+              transformOrigin: "60% 30%",
+              opacity: "0",
+            }}
+          />
+          <div
             style={{
               position: "relative",
-              margin: "-40px 1% 0",
-              minHeight: "850px",
-              overflow: "hidden",
-              backgroundColor: "#1f4460",
+              padding: "110px 24px 60px",
               display: "flex",
+              flexDirection: "column",
               alignItems: "center",
-              justifyContent: "center",
+              textAlign: "center",
+              gap: "30px",
+              color: "#ffffff",
             }}
           >
-            <img
-              className="hero-photo"
-              src={hero}
-              alt="A nurse and an older man smiling as they talk"
+            <h1
               style={{
-                position: "absolute",
-                left: "0",
-                top: "40px",
-                width: "100%",
-                height: "calc(100% - 40px)",
-                objectFit: "cover",
-                objectPosition: "50% 0%",
-                filter: "brightness(0.46)",
-              }}
-            />
-            <div
-              style={{
-                position: "relative",
-                padding: "110px 24px 60px",
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                textAlign: "center",
-                gap: "30px",
-                color: "#ffffff",
+                margin: "0",
+                fontWeight: "500",
+                letterSpacing: "-0.025em",
+                lineHeight: "1.06",
+                fontSize: "clamp(44px, 5.4vw, 78px)",
               }}
             >
-              <h1
+              <span className="w" style={{ animationDelay: "0.00s" }}>
+                Listening
+              </span>{" "}
+              <span className="w" style={{ animationDelay: "0.09s" }}>
+                for
+              </span>{" "}
+              <span className="w" style={{ animationDelay: "0.18s" }}>
+                what
+              </span>{" "}
+              <span className="w" style={{ animationDelay: "0.27s" }}>
+                comes
+              </span>{" "}
+              <span className="w" style={{ animationDelay: "0.36s" }}>
+                next.
+              </span>
+            </h1>
+            <p style={{ margin: "0", fontSize: "18px", letterSpacing: "-0.01em" }}>
+              We are developing a small sensor for people living with COPD.
+            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
+              <Link
+                to="/team#talk"
+                className="b"
                 style={{
-                  margin: "0",
+                  display: "inline-block",
+                  textDecoration: "none",
                   fontWeight: "500",
-                  letterSpacing: "-0.025em",
-                  lineHeight: "1.06",
-                  fontSize: "clamp(44px, 5.4vw, 78px)",
+                  fontSize: "16px",
+                  letterSpacing: "-0.02em",
+                  lineHeight: "49px",
+                  padding: "0 38px",
+                  borderRadius: "27px",
+                  whiteSpace: "nowrap",
+                  background: "#ffffff",
+                  color: "#1f4460",
+                  border: "1.5px solid #ffffff",
                 }}
               >
-                <span className="w" style={{ animationDelay: "0.00s" }}>
-                  Listening
-                </span>{" "}
-                <span className="w" style={{ animationDelay: "0.09s" }}>
-                  for
-                </span>{" "}
-                <span className="w" style={{ animationDelay: "0.18s" }}>
-                  what
-                </span>{" "}
-                <span className="w" style={{ animationDelay: "0.27s" }}>
-                  comes
-                </span>{" "}
-                <span className="w" style={{ animationDelay: "0.36s" }}>
-                  next.
-                </span>
-              </h1>
-              <p style={{ margin: "0", fontSize: "18px", letterSpacing: "-0.01em" }}>
-                We are developing a small sensor for people living with COPD.
-              </p>
-              <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
-                <Link
-                  to="/contact"
-                  className="b"
-                  style={{
-                    display: "inline-block",
-                    textDecoration: "none",
-                    fontWeight: "500",
-                    fontSize: "16px",
-                    letterSpacing: "-0.02em",
-                    lineHeight: "49px",
-                    padding: "0 38px",
-                    borderRadius: "27px",
-                    whiteSpace: "nowrap",
-                    background: "#ffffff",
-                    color: "#1f4460",
-                    border: "1.5px solid #ffffff",
-                  }}
-                >
-                  Talk to us
-                </Link>
-                <Link
-                  to="/vision"
-                  className="b"
-                  style={{
-                    display: "inline-block",
-                    textDecoration: "none",
-                    fontWeight: "500",
-                    fontSize: "16px",
-                    letterSpacing: "-0.02em",
-                    lineHeight: "49px",
-                    padding: "0 38px",
-                    borderRadius: "27px",
-                    whiteSpace: "nowrap",
-                    background: "transparent",
-                    color: "#ffffff",
-                    border: "1.5px solid #ffffff",
-                  }}
-                >
-                  Our vision
-                </Link>
-              </div>
+                Talk to us
+              </Link>
+              <Link
+                to="/vision"
+                className="b"
+                style={{
+                  display: "inline-block",
+                  textDecoration: "none",
+                  fontWeight: "500",
+                  fontSize: "16px",
+                  letterSpacing: "-0.02em",
+                  lineHeight: "49px",
+                  padding: "0 38px",
+                  borderRadius: "27px",
+                  whiteSpace: "nowrap",
+                  background: "transparent",
+                  color: "#ffffff",
+                  border: "1.5px solid #ffffff",
+                }}
+              >
+                Our vision
+              </Link>
             </div>
-          </section>
-          <div style={{ height: "20px" }} />
-        </>
-      }
-    >
+          </div>
+        </section>
+        <div style={{ height: "20px" }}></div>
+      </div>
       <section
         style={{
           maxWidth: "1360px",
@@ -171,15 +187,11 @@ const Index = () => {
                 gap: "72px",
               }}
             >
-              <img
-                src={dtuSkylab}
-                alt="DTU Skylab"
-                style={{ height: "20px", width: "auto", filter: "grayscale(1)" }}
-              />
+              <img src={dtu} alt="DTU" style={{ height: "46px", width: "auto", filter: "grayscale(1)" }} />
               <img
                 src={bioinnovation}
                 alt="BioInnovation Institute"
-                style={{ height: "40px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "32px", width: "auto", filter: "grayscale(1)" }}
               />
               <img
                 src={christianNielsensFond}
@@ -187,9 +199,9 @@ const Index = () => {
                 style={{ height: "44px", width: "auto", filter: "grayscale(1)" }}
               />
               <img
-                src={ottoMonstedFond}
-                alt="Otto Mønsteds Fond"
-                style={{ height: "30px", width: "auto", filter: "grayscale(1)" }}
+                src={mollerensFond}
+                alt="Møllerens Fond"
+                style={{ height: "50px", width: "auto", filter: "grayscale(1)" }}
               />
               <img
                 src={ottoBruunsFond}
@@ -215,11 +227,11 @@ const Index = () => {
                 gap: "72px",
               }}
             >
-              <img src={dtuSkylab} alt="" style={{ height: "20px", width: "auto", filter: "grayscale(1)" }} />
+              <img src={dtu} alt="" style={{ height: "46px", width: "auto", filter: "grayscale(1)" }} />
               <img
                 src={bioinnovation}
                 alt=""
-                style={{ height: "40px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "32px", width: "auto", filter: "grayscale(1)" }}
               />
               <img
                 src={christianNielsensFond}
@@ -227,9 +239,9 @@ const Index = () => {
                 style={{ height: "44px", width: "auto", filter: "grayscale(1)" }}
               />
               <img
-                src={ottoMonstedFond}
+                src={mollerensFond}
                 alt=""
-                style={{ height: "30px", width: "auto", filter: "grayscale(1)" }}
+                style={{ height: "50px", width: "auto", filter: "grayscale(1)" }}
               />
               <img
                 src={ottoBruunsFond}
@@ -258,48 +270,7 @@ const Index = () => {
         >
           The product
         </div>
-        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "48px 60px" }}>
-          <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column", gap: "12px" }}>
-            <div style={{ background: "#1f4460", borderRadius: "9px", overflow: "hidden" }}>
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 540 420"
-                style={{ display: "block", width: "100%", height: "auto" }}
-              >
-                <circle
-                  className="r"
-                  cx="270"
-                  cy="210"
-                  r="190"
-                  fill="none"
-                  stroke="#a9c8dc"
-                  strokeWidth="1.5"
-                  opacity="0.4"
-                />
-                <circle
-                  className="r"
-                  cx="270"
-                  cy="210"
-                  r="146"
-                  fill="none"
-                  stroke="#a9c8dc"
-                  strokeWidth="3"
-                  opacity="0.4"
-                />
-                <circle
-                  className="r"
-                  cx="270"
-                  cy="210"
-                  r="104"
-                  fill="none"
-                  stroke="#a9c8dc"
-                  strokeWidth="9"
-                  opacity="0.4"
-                />
-                <circle cx="270" cy="210" r="64" fill="#a9c8dc" opacity="0.4" />
-              </svg>
-            </div>
-          </div>
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", gap: "32px 60px" }}>
           <div
             style={{
               flex: "1 1 420px",
@@ -323,139 +294,8 @@ const Index = () => {
             <p style={{ margin: "0", fontSize: "19px", lineHeight: "1.35", letterSpacing: "-0.02em" }}>
               A small sensor for use at home, with the aim of bringing a change to a clinician sooner.
             </p>
-            <div style={{ alignSelf: "stretch", display: "flex", flexDirection: "column", gap: "6px" }}>
-              <div style={{ background: "#edeff0", borderRadius: "8px" }}>
-                <button
-                  type="button"
-                  onClick={() => toggle(1)}
-                  aria-expanded={open === 1}
-                  style={{
-                    width: "100%",
-                    minHeight: "44px",
-                    border: "0",
-                    background: "transparent",
-                    font: "inherit",
-                    fontWeight: "500",
-                    color: "#0b131a",
-                    textAlign: "left",
-                    padding: "0 14px",
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "13px",
-                    cursor: "pointer",
-                  }}
-                >
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      fontSize: "24px",
-                      fontWeight: "400",
-                      lineHeight: "1",
-                      color: "#6b7780",
-                      width: "14px",
-                    }}
-                  >
-                    {open === 1 ? "–" : "+"}
-                  </span>
-                  <span>Who is it for?</span>
-                </button>
-                {open === 1 && (
-                  <>
-                    <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
-                      People living with COPD, and the respiratory teams who look after them.
-                    </p>
-                  </>
-                )}
-              </div>
-              <div style={{ background: "#edeff0", borderRadius: "8px" }}>
-                <button
-                  type="button"
-                  onClick={() => toggle(2)}
-                  aria-expanded={open === 2}
-                  style={{
-                    width: "100%",
-                    minHeight: "44px",
-                    border: "0",
-                    background: "transparent",
-                    font: "inherit",
-                    fontWeight: "500",
-                    color: "#0b131a",
-                    textAlign: "left",
-                    padding: "0 14px",
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "13px",
-                    cursor: "pointer",
-                  }}
-                >
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      fontSize: "24px",
-                      fontWeight: "400",
-                      lineHeight: "1",
-                      color: "#6b7780",
-                      width: "14px",
-                    }}
-                  >
-                    {open === 2 ? "–" : "+"}
-                  </span>
-                  <span>Why at home?</span>
-                </button>
-                {open === 2 && (
-                  <>
-                    <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
-                      Flare-ups start between appointments, when nobody is watching.
-                    </p>
-                  </>
-                )}
-              </div>
-              <div style={{ background: "#edeff0", borderRadius: "8px" }}>
-                <button
-                  type="button"
-                  onClick={() => toggle(3)}
-                  aria-expanded={open === 3}
-                  style={{
-                    width: "100%",
-                    minHeight: "44px",
-                    border: "0",
-                    background: "transparent",
-                    font: "inherit",
-                    fontWeight: "500",
-                    color: "#0b131a",
-                    textAlign: "left",
-                    padding: "0 14px",
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "13px",
-                    cursor: "pointer",
-                  }}
-                >
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      fontSize: "24px",
-                      fontWeight: "400",
-                      lineHeight: "1",
-                      color: "#6b7780",
-                      width: "14px",
-                    }}
-                  >
-                    {open === 3 ? "–" : "+"}
-                  </span>
-                  <span>Who sees the data?</span>
-                </button>
-                {open === 3 && (
-                  <>
-                    <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
-                      The care team. They review it and decide what to do next.
-                    </p>
-                  </>
-                )}
-              </div>
-            </div>
             <Link
-              to="/contact"
+              to="/team#talk"
               className="b"
               style={{
                 display: "inline-block",
@@ -474,6 +314,137 @@ const Index = () => {
             >
               Join the waiting list
             </Link>
+          </div>
+          <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column", gap: "6px" }}>
+            <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+              <button
+                type="button"
+                onClick={() => toggle(1)}
+                aria-expanded={open === 1}
+                style={{
+                  width: "100%",
+                  minHeight: "44px",
+                  border: "0",
+                  background: "transparent",
+                  font: "inherit",
+                  fontWeight: "500",
+                  color: "#0b131a",
+                  textAlign: "left",
+                  padding: "0 14px",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "13px",
+                  cursor: "pointer",
+                }}
+              >
+                <span
+                  aria-hidden="true"
+                  style={{
+                    fontSize: "24px",
+                    fontWeight: "400",
+                    lineHeight: "1",
+                    color: "#6b7780",
+                    width: "14px",
+                  }}
+                >
+                  {open === 1 ? "–" : "+"}
+                </span>
+                <span>Who is it for?</span>
+              </button>
+              {open === 1 && (
+                <>
+                  <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                    People living with COPD, and the respiratory teams who look after them.
+                  </p>
+                </>
+              )}
+            </div>
+            <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+              <button
+                type="button"
+                onClick={() => toggle(2)}
+                aria-expanded={open === 2}
+                style={{
+                  width: "100%",
+                  minHeight: "44px",
+                  border: "0",
+                  background: "transparent",
+                  font: "inherit",
+                  fontWeight: "500",
+                  color: "#0b131a",
+                  textAlign: "left",
+                  padding: "0 14px",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "13px",
+                  cursor: "pointer",
+                }}
+              >
+                <span
+                  aria-hidden="true"
+                  style={{
+                    fontSize: "24px",
+                    fontWeight: "400",
+                    lineHeight: "1",
+                    color: "#6b7780",
+                    width: "14px",
+                  }}
+                >
+                  {open === 2 ? "–" : "+"}
+                </span>
+                <span>Why at home?</span>
+              </button>
+              {open === 2 && (
+                <>
+                  <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                    Flare-ups start between appointments, when nobody is watching.
+                  </p>
+                </>
+              )}
+            </div>
+            <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+              <button
+                type="button"
+                onClick={() => toggle(3)}
+                aria-expanded={open === 3}
+                style={{
+                  width: "100%",
+                  minHeight: "44px",
+                  border: "0",
+                  background: "transparent",
+                  font: "inherit",
+                  fontWeight: "500",
+                  color: "#0b131a",
+                  textAlign: "left",
+                  padding: "0 14px",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "13px",
+                  cursor: "pointer",
+                }}
+              >
+                <span
+                  aria-hidden="true"
+                  style={{
+                    fontSize: "24px",
+                    fontWeight: "400",
+                    lineHeight: "1",
+                    color: "#6b7780",
+                    width: "14px",
+                  }}
+                >
+                  {open === 3 ? "–" : "+"}
+                </span>
+                <span>Who sees the data?</span>
+              </button>
+              {open === 3 && (
+                <>
+                  <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                    The care team. They review it and decide what to do next.
+                  </p>
+                </>
+              )}
+            </div>
           </div>
         </div>
       </section>
@@ -519,7 +490,7 @@ const Index = () => {
               </p>
             </div>
             <Link
-              to="/contact"
+              to="/team#talk"
               className="b"
               style={{
                 display: "inline-block",

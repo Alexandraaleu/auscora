@@ -5,7 +5,6 @@ const nav = [
   ["/", "Home"],
   ["/team", "Team"],
   ["/vision", "Vision"],
-  ["/careers", "Careers"],
 ] as const;
 
 const Header = () => {
@@ -16,6 +15,7 @@ const Header = () => {
         background: "#ffffff",
         border: "1px solid #0b131a",
         borderRadius: "7px",
+        boxShadow: "0 6px 24px -14px rgba(11,19,26,0.45)",
         padding: "9px 10px 9px 24px",
         display: "flex",
         flexWrap: "wrap",
@@ -47,7 +47,7 @@ const Header = () => {
       </nav>
       <div style={{ flex: "1 1 150px", display: "flex", justifyContent: "flex-end" }}>
         <Link
-          to="/contact"
+          to="/team#talk"
           className="b"
           style={{
             textDecoration: "none",
