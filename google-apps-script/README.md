@@ -40,7 +40,7 @@ Paste the URL into `src/lib/submitLead.ts`:
 export const LEADS_ENDPOINT = "https://script.google.com/macros/s/XXXX/exec";
 ```
 
-Commit (or ask Lovable to make that change) and test the form once in each
+Commit the change and test the form once in each
 mode (“Join the waiting list” and “Partner with us”).
 
 ## Updating the script later
