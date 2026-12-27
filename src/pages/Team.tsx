@@ -55,8 +55,8 @@ const Team = () => {
         <div
           style={{
             alignSelf: "flex-start",
-            background: "#e4e7e8",
-            color: "#0b131a",
+            background: "#eef3f6",
+            color: "#1f4460",
             borderRadius: "4px",
             padding: "5px 12px",
             fontSize: "14px",
@@ -329,6 +329,7 @@ const Team = () => {
           paddingLeft: "24px",
           paddingRight: "24px",
           paddingTop: "90px",
+          paddingBottom: "20px",
           display: "flex",
           flexWrap: "wrap",
           gap: "32px 60px",
@@ -421,15 +422,23 @@ const Team = () => {
           </div>
         </div>
       </section>
-      <section id="roles" style={{ margin: "110px 1% 0", background: "#e9ebec", borderRadius: "7px" }}>
+      <section
+        id="roles"
+        className="f"
+        style={{
+          marginTop: "60px",
+          background:
+            "linear-gradient(180deg, #ffffff 0, #f7f9fa 160px, #f7f9fa calc(100% - 160px), #ffffff 100%)",
+        }}
+      >
         <div
           style={{
             maxWidth: "1360px",
             margin: "0 auto",
             paddingLeft: "24px",
             paddingRight: "24px",
-            paddingTop: "60px",
-            paddingBottom: "36px",
+            paddingTop: "110px",
+            paddingBottom: "80px",
             display: "flex",
             flexDirection: "column",
             gap: "40px",
@@ -468,7 +477,7 @@ const Team = () => {
                 href="mailto:auscoradk@gmail.com"
                 style={{
                   textDecoration: "none",
-                  borderTop: "1px solid #c9cfd3",
+                  borderTop: "1px solid #e1e6e9",
                   padding: "28px 0",
                   display: "flex",
                   flexWrap: "wrap",
@@ -485,7 +494,7 @@ const Team = () => {
                 href="mailto:auscoradk@gmail.com"
                 style={{
                   textDecoration: "none",
-                  borderTop: "1px solid #c9cfd3",
+                  borderTop: "1px solid #e1e6e9",
                   padding: "28px 0",
                   display: "flex",
                   flexWrap: "wrap",
@@ -502,7 +511,7 @@ const Team = () => {
                 href="mailto:auscoradk@gmail.com"
                 style={{
                   textDecoration: "none",
-                  borderTop: "1px solid #c9cfd3",
+                  borderTop: "1px solid #e1e6e9",
                   padding: "28px 0",
                   display: "flex",
                   flexWrap: "wrap",
@@ -529,8 +538,8 @@ const Team = () => {
           margin: "0 auto",
           paddingLeft: "24px",
           paddingRight: "24px",
-          paddingTop: "100px",
-          paddingBottom: "110px",
+          paddingTop: "50px",
+          paddingBottom: "120px",
           display: "flex",
           flexWrap: "wrap",
           gap: "48px 80px",
@@ -548,8 +557,8 @@ const Team = () => {
           <div
             style={{
               alignSelf: "flex-start",
-              background: "#e4e7e8",
-              color: "#0b131a",
+              background: "#eef3f6",
+              color: "#1f4460",
               borderRadius: "4px",
               padding: "5px 12px",
               fontSize: "14px",
@@ -603,7 +612,7 @@ const Team = () => {
           onSubmit={submit}
           style={{ flex: "1.2 1 400px", display: "flex", flexDirection: "column", gap: "18px" }}
         >
-          <div style={{ background: "#e9ebec", borderRadius: "26px", padding: "4px", display: "flex" }}>
+          <div style={{ background: "#eef2f4", borderRadius: "26px", padding: "4px", display: "flex" }}>
             <button
               type="button"
               onClick={() => setType("waitlist")}

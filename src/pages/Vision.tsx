@@ -21,8 +21,8 @@ const Vision = () => {
         <div
           style={{
             alignSelf: "flex-start",
-            background: "#e4e7e8",
-            color: "#0b131a",
+            background: "#eef3f6",
+            color: "#1f4460",
             borderRadius: "4px",
             padding: "5px 12px",
             fontSize: "14px",
@@ -90,8 +90,15 @@ const Vision = () => {
         </div>
         <div style={{ marginTop: "14px", display: "flex", flexWrap: "wrap", gap: "10px" }}>
           <div style={{ flex: "1 1 320px", display: "flex", flexDirection: "column", gap: "10px" }}>
-            <div style={{ flex: "1 1 auto", background: "#e9ebec", borderRadius: "9px", padding: "24px" }}>
-              <p style={{ margin: "0", fontSize: "25px", lineHeight: "1.24", letterSpacing: "-0.015em" }}>
+            <div
+              style={{
+                flex: "1 1 auto",
+                display: "flex",
+                alignItems: "center",
+                padding: "24px clamp(0px, 3vw, 44px) 24px 0",
+              }}
+            >
+              <p style={{ margin: "0", fontSize: "29px", lineHeight: "1.26", letterSpacing: "-0.015em" }}>
                 People with COPD spend most of their lives away from the clinic. That is where flare-ups
                 begin. Our mission is to give care teams a view of those days, so they can act before a change
                 becomes an emergency.
@@ -113,19 +120,21 @@ const Vision = () => {
         </div>
       </section>
       <section
+        className="f"
         style={{
           fontFamily: "'Inter Tight', Inter, system-ui, sans-serif",
           fontSize: "16px",
           lineHeight: "1.45",
           color: "#0b131a",
-          background: "#f5f6f6",
+          background:
+            "linear-gradient(180deg, #ffffff 0, #f7f9fa 160px, #f7f9fa calc(100% - 160px), #ffffff 100%)",
         }}
       >
         <div
           style={{
             maxWidth: "1310px",
             margin: "0 auto",
-            padding: "72px 24px 90px",
+            padding: "96px 24px 110px",
             display: "flex",
             flexDirection: "column",
             alignItems: "center",
@@ -277,13 +286,14 @@ const Vision = () => {
         </div>
       </section>
       <section
+        className="f"
         style={{
           maxWidth: "1360px",
           margin: "0 auto",
           paddingLeft: "24px",
           paddingRight: "24px",
-          paddingTop: "104px",
-          paddingBottom: "110px",
+          paddingTop: "48px",
+          paddingBottom: "120px",
           display: "flex",
           flexDirection: "column",
           gap: "18px",
@@ -292,8 +302,8 @@ const Vision = () => {
         <div
           style={{
             alignSelf: "flex-start",
-            background: "#e4e7e8",
-            color: "#0b131a",
+            background: "#eef3f6",
+            color: "#1f4460",
             borderRadius: "4px",
             padding: "5px 12px",
             fontSize: "14px",
@@ -315,13 +325,13 @@ const Vision = () => {
           Why we do this.
         </h2>
         <div style={{ marginTop: "30px", display: "flex", flexWrap: "wrap", gap: "32px 24px" }}>
-          <div style={{ flex: "1 1 260px", borderTop: "1px solid #c9cfd3", paddingTop: "20px" }}>
+          <div style={{ flex: "1 1 260px", borderTop: "1px solid #e1e6e9", paddingTop: "20px" }}>
             <div style={{ fontSize: "82px", fontWeight: "500", letterSpacing: "-0.035em", lineHeight: "1" }}>
               3.4M
             </div>
             <p style={{ margin: "14px 0 0", fontSize: "17px", color: "#4d5a64" }}>deaths from COPD in 2023</p>
           </div>
-          <div style={{ flex: "1 1 260px", borderTop: "1px solid #c9cfd3", paddingTop: "20px" }}>
+          <div style={{ flex: "1 1 260px", borderTop: "1px solid #e1e6e9", paddingTop: "20px" }}>
             <div style={{ fontSize: "82px", fontWeight: "500", letterSpacing: "-0.035em", lineHeight: "1" }}>
               3rd
             </div>
@@ -329,7 +339,7 @@ const Vision = () => {
               leading cause of death worldwide
             </p>
           </div>
-          <div style={{ flex: "1 1 260px", borderTop: "1px solid #c9cfd3", paddingTop: "20px" }}>
+          <div style={{ flex: "1 1 260px", borderTop: "1px solid #e1e6e9", paddingTop: "20px" }}>
             <div style={{ fontSize: "82px", fontWeight: "500", letterSpacing: "-0.035em", lineHeight: "1" }}>
               6%
             </div>

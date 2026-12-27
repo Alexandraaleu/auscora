@@ -13,9 +13,9 @@ const Header = () => {
     <header
       style={{
         background: "#ffffff",
-        border: "1px solid #0b131a",
-        borderRadius: "7px",
-        boxShadow: "0 6px 24px -14px rgba(11,19,26,0.45)",
+        border: "1px solid rgba(11,19,26,0.08)",
+        borderRadius: "12px",
+        boxShadow: "0 8px 28px -16px rgba(11,19,26,0.35)",
         padding: "9px 10px 9px 24px",
         display: "flex",
         flexWrap: "wrap",

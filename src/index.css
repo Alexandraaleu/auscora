@@ -196,9 +196,18 @@
 @keyframes ring{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}
 .r{animation:ring 6s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.r{animation:none}}
+/* Sections fade in softly as they scroll into view; pages fade in when opened. */
+.f{animation:f both linear;animation-timeline:view();animation-range:cover 0px cover 260px}
+@keyframes f{from{opacity:0}}
+@supports not (animation-timeline:view()){.f{animation:none}}
+@media (prefers-reduced-motion:reduce){.f{animation:none}}
+@media print { .f { animation: none; } }
+.site main { animation: page .5s ease-out both; }
+@keyframes page { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .site main { animation: none; } }
 .site-bar { position: sticky; top: 0; z-index: 10; padding: 9px 1.2% 0; }
 .site section[id] { scroll-margin-top: 90px; }
-.hero-wrap { background: #0b131a; margin-top: -76px; padding-top: 35px; }
+.hero-wrap { background: #353a3d; margin-top: -76px; }
 .p1{animation:p1 18s ease-in-out infinite}.p2{animation:p2 18s ease-in-out infinite}
 @keyframes p1{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
 @keyframes p2{0%,38%{opacity:0;transform:scale(1.12)}50%,88%{opacity:1}94%{transform:scale(1)}100%{opacity:0;transform:scale(1)}}
@@ -211,7 +220,8 @@
 @media (max-width: 720px) {
   .hero-photo { object-position: 84% 0% !important; }
   .p2 { object-position: 76% 20% !important; }
-  .hero-wrap { margin-top: -108px; padding-top: 66px; }
+  .hero-wrap { margin-top: -108px; }
+  .hero-wrap img { top: 62px !important; height: calc(100% - 62px) !important; }
   .site section[id] { scroll-margin-top: 116px; }
   .site header nav { order: 3; flex: 1 1 100%; }
   .site header > a, .site header > div { flex: 0 0 auto !important; }

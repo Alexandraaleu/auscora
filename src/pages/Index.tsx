@@ -20,10 +20,9 @@ const Index = () => {
         <section
           style={{
             position: "relative",
-            margin: "0 1%",
-            minHeight: "850px",
+            minHeight: "870px",
             overflow: "hidden",
-            backgroundColor: "#1f4460",
+            backgroundColor: "#353a3d",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
@@ -36,9 +35,9 @@ const Index = () => {
             style={{
               position: "absolute",
               left: "0",
-              top: "40px",
+              top: "26px",
               width: "100%",
-              height: "calc(100% - 40px)",
+              height: "calc(100% - 26px)",
               objectFit: "cover",
               filter: "brightness(0.44)",
               objectPosition: "50% 0%",
@@ -52,9 +51,9 @@ const Index = () => {
             style={{
               position: "absolute",
               left: "0",
-              top: "40px",
+              top: "26px",
               width: "100%",
-              height: "calc(100% - 40px)",
+              height: "calc(100% - 26px)",
               objectFit: "cover",
               filter: "brightness(0.37) saturate(0.5)",
               objectPosition: "50% 20%",
@@ -146,7 +145,6 @@ const Index = () => {
             </div>
           </div>
         </section>
-        <div style={{ height: "20px" }}></div>
       </div>
       <section
         style={{
@@ -259,8 +257,8 @@ const Index = () => {
         <div
           style={{
             alignSelf: "flex-start",
-            background: "#e4e7e8",
-            color: "#0b131a",
+            background: "#eef3f6",
+            color: "#1f4460",
             borderRadius: "4px",
             padding: "5px 12px",
             fontSize: "14px",
@@ -315,22 +313,22 @@ const Index = () => {
               Join the waiting list
             </Link>
           </div>
-          <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column", gap: "6px" }}>
-            <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+          <div style={{ flex: "1 1 420px", display: "flex", flexDirection: "column" }}>
+            <div style={{ borderBottom: "1px solid #e1e6e9" }}>
               <button
                 type="button"
                 onClick={() => toggle(1)}
                 aria-expanded={open === 1}
                 style={{
                   width: "100%",
-                  minHeight: "44px",
+                  minHeight: "64px",
                   border: "0",
                   background: "transparent",
                   font: "inherit",
                   fontWeight: "500",
                   color: "#0b131a",
                   textAlign: "left",
-                  padding: "0 14px",
+                  padding: "0",
                   display: "flex",
                   alignItems: "center",
                   gap: "13px",
@@ -353,27 +351,27 @@ const Index = () => {
               </button>
               {open === 1 && (
                 <>
-                  <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                  <p style={{ margin: "0", padding: "0 20px 22px 27px", color: "#4d5a64" }}>
                     People living with COPD, and the respiratory teams who look after them.
                   </p>
                 </>
               )}
             </div>
-            <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+            <div style={{ borderBottom: "1px solid #e1e6e9" }}>
               <button
                 type="button"
                 onClick={() => toggle(2)}
                 aria-expanded={open === 2}
                 style={{
                   width: "100%",
-                  minHeight: "44px",
+                  minHeight: "64px",
                   border: "0",
                   background: "transparent",
                   font: "inherit",
                   fontWeight: "500",
                   color: "#0b131a",
                   textAlign: "left",
-                  padding: "0 14px",
+                  padding: "0",
                   display: "flex",
                   alignItems: "center",
                   gap: "13px",
@@ -396,27 +394,27 @@ const Index = () => {
               </button>
               {open === 2 && (
                 <>
-                  <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                  <p style={{ margin: "0", padding: "0 20px 22px 27px", color: "#4d5a64" }}>
                     Flare-ups start between appointments, when nobody is watching.
                   </p>
                 </>
               )}
             </div>
-            <div style={{ background: "#edeff0", borderRadius: "8px" }}>
+            <div style={{ borderBottom: "1px solid #e1e6e9" }}>
               <button
                 type="button"
                 onClick={() => toggle(3)}
                 aria-expanded={open === 3}
                 style={{
                   width: "100%",
-                  minHeight: "44px",
+                  minHeight: "64px",
                   border: "0",
                   background: "transparent",
                   font: "inherit",
                   fontWeight: "500",
                   color: "#0b131a",
                   textAlign: "left",
-                  padding: "0 14px",
+                  padding: "0",
                   display: "flex",
                   alignItems: "center",
                   gap: "13px",
@@ -439,7 +437,7 @@ const Index = () => {
               </button>
               {open === 3 && (
                 <>
-                  <p style={{ margin: "0", padding: "0 20px 16px 41px", color: "#4d5a64" }}>
+                  <p style={{ margin: "0", padding: "0 20px 22px 27px", color: "#4d5a64" }}>
                     The care team. They review it and decide what to do next.
                   </p>
                 </>
@@ -448,15 +446,21 @@ const Index = () => {
           </div>
         </div>
       </section>
-      <section style={{ margin: "0 1%", background: "#e9ebec", borderRadius: "7px" }}>
+      <section
+        className="f"
+        style={{
+          background:
+            "linear-gradient(180deg, #ffffff 0, #f7f9fa 160px, #f7f9fa calc(100% - 160px), #ffffff 100%)",
+        }}
+      >
         <div
           style={{
             maxWidth: "1360px",
             margin: "0 auto",
             paddingLeft: "24px",
             paddingRight: "24px",
-            paddingTop: "60px",
-            paddingBottom: "60px",
+            paddingTop: "110px",
+            paddingBottom: "110px",
             display: "flex",
             flexDirection: "column",
             gap: "16px",
@@ -856,13 +860,14 @@ const Index = () => {
         </div>
       </section>
       <section
+        className="f"
         style={{
           maxWidth: "1360px",
           margin: "0 auto",
           paddingLeft: "24px",
           paddingRight: "24px",
-          paddingTop: "104px",
-          paddingBottom: "100px",
+          paddingTop: "40px",
+          paddingBottom: "120px",
           display: "flex",
           flexDirection: "column",
           gap: "18px",
@@ -871,8 +876,8 @@ const Index = () => {
         <div
           style={{
             alignSelf: "flex-start",
-            background: "#e4e7e8",
-            color: "#0b131a",
+            background: "#eef3f6",
+            color: "#1f4460",
             borderRadius: "4px",
             padding: "5px 12px",
             fontSize: "14px",
@@ -975,11 +980,11 @@ const Index = () => {
             <div
               style={{
                 flex: "1 1 auto",
-                background: "#e9ebec",
-                borderRadius: "9px",
-                padding: "24px",
-                fontSize: "27px",
-                lineHeight: "1.24",
+                display: "flex",
+                alignItems: "center",
+                padding: "24px clamp(0px, 3vw, 44px)",
+                fontSize: "29px",
+                lineHeight: "1.26",
                 letterSpacing: "-0.015em",
               }}
             >
